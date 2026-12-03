@@ -1,29 +1,109 @@
 {
-  "collectedAt": "2026-12-02T10:56:20.940Z",
+  "collectedAt": "2026-12-03T13:26:05.068Z",
   "sources": [
     {
       "id": "yu-news",
       "label": "영대소식",
-      "checkedAt": "2026-12-02T10:56:20.940Z",
-      "collectedAt": "2026-12-02T10:56:20.940Z",
+      "checkedAt": "2026-12-03T13:26:05.068Z",
+      "collectedAt": "2026-12-03T13:26:05.068Z",
       "state": "ok"
     },
     {
       "id": "yu-career",
       "label": "어울림",
-      "checkedAt": "2026-12-02T10:56:20.940Z",
-      "collectedAt": "2026-12-02T10:56:20.940Z",
+      "checkedAt": "2026-12-03T13:26:05.068Z",
+      "collectedAt": "2026-12-03T13:26:05.068Z",
       "state": "alternative"
     },
     {
       "id": "yu-yutopia",
       "label": "유토피아",
-      "checkedAt": "2026-12-02T10:56:20.940Z",
+      "checkedAt": "2026-12-03T13:26:05.068Z",
       "collectedAt": null,
       "state": "stale"
     }
   ],
   "items": [
+    {
+      "id": "auto-yu-news-232784311",
+      "type": "news",
+      "badge": "영대소식",
+      "icon": "📢",
+      "title": "✏️2026 경북지역 혁신 공공기관 취업캠프",
+      "summary": "",
+      "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=232784311",
+      "source": "영남대학교",
+      "publishedAt": "2026-12-03",
+      "hits": 648,
+      "enabled": true,
+      "auto": true,
+      "sourceId": "yu-news",
+      "order": 5000
+    },
+    {
+      "id": "auto-yu-news-232784310",
+      "type": "news",
+      "badge": "영대소식",
+      "icon": "📢",
+      "title": "(재게시) 2026학년도 교육수요자 만족도 조사 실시 안내(일정: 2026.11.24.(화) ~ 12.07.(월))",
+      "summary": "",
+      "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=232784310",
+      "source": "영남대학교",
+      "publishedAt": "2026-12-03",
+      "hits": 571,
+      "enabled": true,
+      "auto": true,
+      "sourceId": "yu-news",
+      "order": 5001
+    },
+    {
+      "id": "auto-yu-news-232784303",
+      "type": "news",
+      "badge": "영대소식",
+      "icon": "📢",
+      "title": "[교육개발센터] 2026-2학기 AI+IT 교수역량 특강(3), (4) '생성형 AI로 업그레이드 하는 수업 및 평가 설계' 안내",
+      "summary": "",
+      "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=232784303",
+      "source": "영남대학교",
+      "publishedAt": "2026-12-03",
+      "hits": 471,
+      "enabled": true,
+      "auto": true,
+      "sourceId": "yu-news",
+      "order": 5002
+    },
+    {
+      "id": "auto-yu-career-232784311",
+      "type": "career",
+      "badge": "어울림",
+      "icon": "📢",
+      "title": "✏️2026 경북지역 혁신 공공기관 취업캠프",
+      "summary": "",
+      "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=232784311",
+      "source": "영남대학교 진로취업지원팀 · 영대소식",
+      "publishedAt": "2026-12-03",
+      "hits": 648,
+      "enabled": true,
+      "auto": true,
+      "sourceId": "yu-career",
+      "order": 5003
+    },
+    {
+      "id": "auto-yu-news-232770167",
+      "type": "news",
+      "badge": "영대소식",
+      "icon": "📢",
+      "title": "[📢모집 중]2026학년도 영남대학교 면접 집중 역량강화 프로그램",
+      "summary": "",
+      "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=232770167",
+      "source": "영남대학교",
+      "publishedAt": "2026-12-02",
+      "hits": 990,
+      "enabled": true,
+      "auto": true,
+      "sourceId": "yu-news",
+      "order": 5004
+    },
     {
       "id": "auto-yu-news-232770160",
       "type": "news",
@@ -34,11 +114,11 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=232770160",
       "source": "영남대학교",
       "publishedAt": "2026-12-02",
-      "hits": 136,
+      "hits": 1027,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-news",
-      "order": 5000
+      "order": 5005
     },
     {
       "id": "auto-yu-news-232770159",
@@ -50,11 +130,11 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=232770159",
       "source": "영남대학교",
       "publishedAt": "2026-12-02",
-      "hits": 143,
+      "hits": 981,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-news",
-      "order": 5001
+      "order": 5006
     },
     {
       "id": "auto-yu-news-232770157",
@@ -66,11 +146,11 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=232770157",
       "source": "영남대학교",
       "publishedAt": "2026-12-02",
-      "hits": 161,
+      "hits": 797,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-news",
-      "order": 5002
+      "order": 5007
     },
     {
       "id": "auto-yu-news-232770156",
@@ -82,11 +162,11 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=232770156",
       "source": "영남대학교",
       "publishedAt": "2026-12-02",
-      "hits": 181,
+      "hits": 777,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-news",
-      "order": 5003
+      "order": 5008
     },
     {
       "id": "auto-yu-news-232770153",
@@ -98,11 +178,11 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=232770153",
       "source": "영남대학교",
       "publishedAt": "2026-12-02",
-      "hits": 184,
+      "hits": 782,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-news",
-      "order": 5004
+      "order": 5009
     },
     {
       "id": "auto-yu-news-232770151",
@@ -114,11 +194,11 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=232770151",
       "source": "영남대학교",
       "publishedAt": "2026-12-02",
-      "hits": 178,
+      "hits": 560,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-news",
-      "order": 5005
+      "order": 5010
     },
     {
       "id": "auto-yu-news-232770147",
@@ -130,11 +210,11 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=232770147",
       "source": "영남대학교",
       "publishedAt": "2026-12-02",
-      "hits": 155,
+      "hits": 450,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-news",
-      "order": 5006
+      "order": 5011
     },
     {
       "id": "auto-yu-news-232770141",
@@ -146,75 +226,27 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=232770141",
       "source": "영남대학교",
       "publishedAt": "2026-12-02",
-      "hits": 224,
+      "hits": 495,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-news",
-      "order": 5007
+      "order": 5012
     },
     {
-      "id": "auto-yu-news-232770132",
-      "type": "news",
-      "badge": "영대소식",
+      "id": "auto-yu-career-232770167",
+      "type": "career",
+      "badge": "어울림",
       "icon": "📢",
-      "title": "[MEGA] AI 모빌리티 공학·뇌과학 융합역량 강화 특강 추가 모집(~12/3)",
+      "title": "[📢모집 중]2026학년도 영남대학교 면접 집중 역량강화 프로그램",
       "summary": "",
-      "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=232770132",
-      "source": "영남대학교",
+      "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=232770167",
+      "source": "영남대학교 진로취업지원팀 · 영대소식",
       "publishedAt": "2026-12-02",
-      "hits": 276,
+      "hits": 990,
       "enabled": true,
       "auto": true,
-      "sourceId": "yu-news",
-      "order": 5008
-    },
-    {
-      "id": "auto-yu-news-232770118",
-      "type": "news",
-      "badge": "영대소식",
-      "icon": "📢",
-      "title": "(채용인원추가)[~12/7(월) 12:00까지] 영남대학교 12월 1차 행정보조직 채용",
-      "summary": "",
-      "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=232770118",
-      "source": "영남대학교",
-      "publishedAt": "2026-12-02",
-      "hits": 437,
-      "enabled": true,
-      "auto": true,
-      "sourceId": "yu-news",
-      "order": 5009
-    },
-    {
-      "id": "auto-yu-news-232770103",
-      "type": "news",
-      "badge": "영대소식",
-      "icon": "📢",
-      "title": "[마감 D-1] 「AI 생활 아카데미」 참가자 모집 (QR 수정) | AI Life Academy – Apply by Dec 3!",
-      "summary": "",
-      "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=232770103",
-      "source": "영남대학교",
-      "publishedAt": "2026-12-02",
-      "hits": 309,
-      "enabled": true,
-      "auto": true,
-      "sourceId": "yu-news",
-      "order": 5010
-    },
-    {
-      "id": "auto-yu-news-232770099",
-      "type": "news",
-      "badge": "영대소식",
-      "icon": "📢",
-      "title": "[디지털융합대학]⭐AI융합학부, 자동차SW학과 부/복수전공 및 전과 신청 모집 ⭐",
-      "summary": "",
-      "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=232770099",
-      "source": "영남대학교",
-      "publishedAt": "2026-12-02",
-      "hits": 286,
-      "enabled": true,
-      "auto": true,
-      "sourceId": "yu-news",
-      "order": 5011
+      "sourceId": "yu-career",
+      "order": 5013
     },
     {
       "id": "auto-yu-career-232770157",
@@ -226,11 +258,11 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=232770157",
       "source": "영남대학교 진로취업지원팀 · 영대소식",
       "publishedAt": "2026-12-02",
-      "hits": 163,
+      "hits": 797,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-career",
-      "order": 5012
+      "order": 5014
     },
     {
       "id": "auto-yu-career-232770118",
@@ -242,11 +274,11 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=232770118",
       "source": "영남대학교 진로취업지원팀 · 영대소식",
       "publishedAt": "2026-12-02",
-      "hits": 437,
+      "hits": 789,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-career",
-      "order": 5013
+      "order": 5015
     },
     {
       "id": "auto-yu-career-232741710",
@@ -258,11 +290,11 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=232741710",
       "source": "영남대학교 진로취업지원팀 · 영대소식",
       "publishedAt": "2026-11-30",
-      "hits": 1157,
+      "hits": 1284,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-career",
-      "order": 5014
+      "order": 5016
     },
     {
       "id": "auto-yu-career-232741627",
@@ -274,11 +306,11 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=232741627",
       "source": "영남대학교 진로취업지원팀 · 영대소식",
       "publishedAt": "2026-11-30",
-      "hits": 512,
+      "hits": 582,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-career",
-      "order": 5015
+      "order": 5017
     },
     {
       "id": "auto-yu-career-232741623",
@@ -290,11 +322,11 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=232741623",
       "source": "영남대학교 진로취업지원팀 · 영대소식",
       "publishedAt": "2026-11-30",
-      "hits": 588,
+      "hits": 664,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-career",
-      "order": 5016
+      "order": 5018
     },
     {
       "id": "auto-yu-career-232670920",
@@ -306,11 +338,11 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=232670920",
       "source": "영남대학교 진로취업지원팀 · 영대소식",
       "publishedAt": "2026-11-25",
-      "hits": 2513,
+      "hits": 2573,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-career",
-      "order": 5017
+      "order": 5019
     },
     {
       "id": "auto-yu-career-232656775",
@@ -322,11 +354,11 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=232656775",
       "source": "영남대학교 진로취업지원팀 · 영대소식",
       "publishedAt": "2026-11-24",
-      "hits": 1517,
+      "hits": 1573,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-career",
-      "order": 5018
+      "order": 5020
     },
     {
       "id": "auto-yu-career-232656750",
@@ -338,39 +370,7 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=232656750",
       "source": "영남대학교 진로취업지원팀 · 영대소식",
       "publishedAt": "2026-11-24",
-      "hits": 1251,
-      "enabled": true,
-      "auto": true,
-      "sourceId": "yu-career",
-      "order": 5019
-    },
-    {
-      "id": "auto-yu-career-232586038",
-      "type": "career",
-      "badge": "어울림",
-      "icon": "📢",
-      "title": "(재게시) [11/20(금) 12:00까지] 영남대학교 11월 2차 행정보조직 채용",
-      "summary": "",
-      "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=232586038",
-      "source": "영남대학교 진로취업지원팀 · 영대소식",
-      "publishedAt": "2026-11-19",
-      "hits": 2338,
-      "enabled": true,
-      "auto": true,
-      "sourceId": "yu-career",
-      "order": 5020
-    },
-    {
-      "id": "auto-yu-career-232571845",
-      "type": "career",
-      "badge": "어울림",
-      "icon": "📢",
-      "title": "[설명회 D-1][🚗현대자동차] 서비스 엔지니어 채용설명회 참여자 모집",
-      "summary": "",
-      "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=232571845",
-      "source": "영남대학교 진로취업지원팀 · 영대소식",
-      "publishedAt": "2026-11-18",
-      "hits": 1489,
+      "hits": 1304,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-career",
