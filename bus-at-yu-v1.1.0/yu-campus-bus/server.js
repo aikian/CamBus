@@ -1432,6 +1432,11 @@ const server = http.createServer(async (req, res) => {
   const url = new URL(req.url, `http://${req.headers.host || 'localhost'}`);
   setSecurityHeaders(res);
   try {
+    if ((req.method === 'GET' || req.method === 'HEAD') && url.pathname === '/robots.txt') {
+      const rules = fs.readFileSync(path.join(ROOT, 'public', 'robots.txt'));
+      res.writeHead(200, { 'Content-Type': 'text/plain; charset=utf-8', 'Content-Length': rules.length });
+      return res.end(req.method === 'HEAD' ? undefined : rules);
+    }
     if (req.method === 'GET' && url.pathname === '/ads.txt') {
       const target = adsTxtRedirect();
       if (target) {
