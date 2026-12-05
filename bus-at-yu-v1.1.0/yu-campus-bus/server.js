@@ -126,7 +126,9 @@ const mime = {
   '.jpg': 'image/jpeg',
   '.jpeg': 'image/jpeg',
   '.ico': 'image/x-icon',
-  '.md': 'text/markdown; charset=utf-8'
+  '.md': 'text/markdown; charset=utf-8',
+  '.txt': 'text/plain; charset=utf-8',
+  '.xml': 'application/xml; charset=utf-8'
 };
 
 function json(res, status, body) {
@@ -1365,6 +1367,8 @@ const PUBLIC_FILES = new Set([
   'index.html', 'yeungnam.html', 'styles.css', 'app.js', 'portal.js', 'ads.js', 'map-ui.js',
   'install.js', 'profile.js', 'route-utils.js', 'subway-router.js', 'sw.js',
   'manifest.webmanifest', 'privacy.html',
+  // 검색엔진·AI 검색용 공개 파일
+  'robots.txt', 'sitemap.xml', 'llms.txt', 'og-image.png',
   // 관리자 콘솔. 로그인 폼 외에는 아무것도 보여주지 않고, 모든 관리 API 는
   // CAMBUS_ADMIN_TOKEN 없이는 401 이다. 운영에서 못 열면 존재 이유가 없어 공개한다.
   'admin.html',

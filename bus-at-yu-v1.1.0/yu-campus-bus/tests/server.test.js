@@ -70,6 +70,18 @@ test('route editor data and Picks feed APIs return usable data', async () => {
   assert.ok(feed.items.length > 0);
 });
 
+test('search files are public and point to the canonical domain', async () => {
+  const get = file => fetch(`http://127.0.0.1:${port}/${file}`);
+  const robots = await get('robots.txt');
+  assert.equal(robots.headers.get('content-type'), 'text/plain; charset=utf-8');
+  assert.match(await robots.text(), /^Sitemap: https:\/\/cambus\.uxo\.kr\/sitemap\.xml$/m);
+  const sitemap = await get('sitemap.xml');
+  assert.equal(sitemap.headers.get('content-type'), 'application/xml; charset=utf-8');
+  assert.match(await sitemap.text(), /<loc>https:\/\/cambus\.uxo\.kr\/yeungnam\.html<\/loc>/);
+  assert.equal((await get('llms.txt')).status, 200);
+  assert.equal((await get('og-image.png')).headers.get('content-type'), 'image/png');
+});
+
 test('ads unlock on the thousandth distinct browser across months', async () => {
   const getConfig = () => fetch(`http://127.0.0.1:${port}/api/ad-config`).then(r => r.json());
   const visit = visitorToken => fetch(`http://127.0.0.1:${port}/api/visit`, {
