@@ -1,29 +1,45 @@
 {
-  "collectedAt": "2026-12-08T14:25:46.345Z",
+  "collectedAt": "2026-12-09T00:59:05.287Z",
   "sources": [
     {
       "id": "yu-news",
       "label": "영대소식",
-      "checkedAt": "2026-12-08T14:25:46.345Z",
-      "collectedAt": "2026-12-08T14:25:46.345Z",
+      "checkedAt": "2026-12-09T00:59:05.287Z",
+      "collectedAt": "2026-12-09T00:59:05.287Z",
       "state": "ok"
     },
     {
       "id": "yu-career",
       "label": "어울림",
-      "checkedAt": "2026-12-08T14:25:46.345Z",
-      "collectedAt": "2026-12-08T14:25:46.345Z",
+      "checkedAt": "2026-12-09T00:59:05.287Z",
+      "collectedAt": "2026-12-09T00:59:05.287Z",
       "state": "alternative"
     },
     {
       "id": "yu-yutopia",
       "label": "유토피아",
-      "checkedAt": "2026-12-08T14:25:46.345Z",
+      "checkedAt": "2026-12-09T00:59:05.287Z",
       "collectedAt": null,
       "state": "stale"
     }
   ],
   "items": [
+    {
+      "id": "auto-yu-news-232869265",
+      "type": "news",
+      "badge": "영대소식",
+      "icon": "📢",
+      "title": "[🎁커피쿠폰] YAT/YST 검사하고 해석특강 들으면 선물이 팡팡!",
+      "summary": "",
+      "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=232869265",
+      "source": "영남대학교",
+      "publishedAt": "2026-12-09",
+      "hits": 71,
+      "enabled": true,
+      "auto": true,
+      "sourceId": "yu-news",
+      "order": 5000
+    },
     {
       "id": "auto-yu-news-232855144",
       "type": "news",
@@ -34,11 +50,11 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=232855144",
       "source": "영남대학교",
       "publishedAt": "2026-12-08",
-      "hits": 628,
+      "hits": 878,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-news",
-      "order": 5000
+      "order": 5001
     },
     {
       "id": "auto-yu-news-232855140",
@@ -50,11 +66,11 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=232855140",
       "source": "영남대학교",
       "publishedAt": "2026-12-08",
-      "hits": 658,
+      "hits": 820,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-news",
-      "order": 5001
+      "order": 5002
     },
     {
       "id": "auto-yu-news-232855096",
@@ -66,11 +82,11 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=232855096",
       "source": "영남대학교",
       "publishedAt": "2026-12-08",
-      "hits": 639,
+      "hits": 777,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-news",
-      "order": 5002
+      "order": 5003
     },
     {
       "id": "auto-yu-news-232855093",
@@ -82,11 +98,11 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=232855093",
       "source": "영남대학교",
       "publishedAt": "2026-12-08",
-      "hits": 667,
+      "hits": 784,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-news",
-      "order": 5003
+      "order": 5004
     },
     {
       "id": "auto-yu-news-232855084",
@@ -98,11 +114,11 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=232855084",
       "source": "영남대학교",
       "publishedAt": "2026-12-08",
-      "hits": 813,
+      "hits": 943,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-news",
-      "order": 5004
+      "order": 5005
     },
     {
       "id": "auto-yu-news-232855071",
@@ -114,11 +130,11 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=232855071",
       "source": "영남대학교",
       "publishedAt": "2026-12-08",
-      "hits": 777,
+      "hits": 904,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-news",
-      "order": 5005
+      "order": 5006
     },
     {
       "id": "auto-yu-news-232840951",
@@ -130,11 +146,11 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=232840951",
       "source": "영남대학교",
       "publishedAt": "2026-12-07",
-      "hits": 1141,
+      "hits": 1204,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-news",
-      "order": 5006
+      "order": 5007
     },
     {
       "id": "auto-yu-news-232840941",
@@ -146,11 +162,11 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=232840941",
       "source": "영남대학교",
       "publishedAt": "2026-12-07",
-      "hits": 1406,
+      "hits": 1462,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-news",
-      "order": 5007
+      "order": 5008
     },
     {
       "id": "auto-yu-news-232840939",
@@ -162,11 +178,11 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=232840939",
       "source": "영남대학교",
       "publishedAt": "2026-12-07",
-      "hits": 1008,
+      "hits": 1055,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-news",
-      "order": 5008
+      "order": 5009
     },
     {
       "id": "auto-yu-news-232840931",
@@ -178,11 +194,11 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=232840931",
       "source": "영남대학교",
       "publishedAt": "2026-12-07",
-      "hits": 1320,
+      "hits": 1367,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-news",
-      "order": 5009
+      "order": 5010
     },
     {
       "id": "auto-yu-news-232840928",
@@ -194,23 +210,7 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=232840928",
       "source": "영남대학교",
       "publishedAt": "2026-12-07",
-      "hits": 1037,
-      "enabled": true,
-      "auto": true,
-      "sourceId": "yu-news",
-      "order": 5010
-    },
-    {
-      "id": "auto-yu-news-232840924",
-      "type": "news",
-      "badge": "영대소식",
-      "icon": "📢",
-      "title": "[대학혁신지원사업] 🎁천마 비상(飛上) 캠프(공감-성장) 참여학생 모집",
-      "summary": "",
-      "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=232840924",
-      "source": "영남대학교",
-      "publishedAt": "2026-12-07",
-      "hits": 1022,
+      "hits": 1074,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-news",
@@ -226,7 +226,7 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=232840941",
       "source": "영남대학교 진로취업지원팀 · 영대소식",
       "publishedAt": "2026-12-07",
-      "hits": 1406,
+      "hits": 1462,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-career",
@@ -242,7 +242,7 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=232840842",
       "source": "영남대학교 진로취업지원팀 · 영대소식",
       "publishedAt": "2026-12-07",
-      "hits": 640,
+      "hits": 665,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-career",
@@ -258,7 +258,7 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=232840841",
       "source": "영남대학교 진로취업지원팀 · 영대소식",
       "publishedAt": "2026-12-07",
-      "hits": 547,
+      "hits": 569,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-career",
@@ -274,7 +274,7 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=232840840",
       "source": "영남대학교 진로취업지원팀 · 영대소식",
       "publishedAt": "2026-12-07",
-      "hits": 446,
+      "hits": 482,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-career",
@@ -290,7 +290,7 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=232798490",
       "source": "영남대학교 진로취업지원팀 · 영대소식",
       "publishedAt": "2026-12-04",
-      "hits": 1208,
+      "hits": 1265,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-career",
@@ -306,7 +306,7 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=232798489",
       "source": "영남대학교 진로취업지원팀 · 영대소식",
       "publishedAt": "2026-12-04",
-      "hits": 879,
+      "hits": 923,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-career",
@@ -322,7 +322,7 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=232784311",
       "source": "영남대학교 진로취업지원팀 · 영대소식",
       "publishedAt": "2026-12-03",
-      "hits": 2249,
+      "hits": 2299,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-career",
@@ -338,7 +338,7 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=232770167",
       "source": "영남대학교 진로취업지원팀 · 영대소식",
       "publishedAt": "2026-12-02",
-      "hits": 2354,
+      "hits": 2423,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-career",
@@ -354,7 +354,7 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=232770157",
       "source": "영남대학교 진로취업지원팀 · 영대소식",
       "publishedAt": "2026-12-02",
-      "hits": 1827,
+      "hits": 1879,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-career",
@@ -370,7 +370,7 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=232770118",
       "source": "영남대학교 진로취업지원팀 · 영대소식",
       "publishedAt": "2026-12-02",
-      "hits": 1351,
+      "hits": 1393,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-career",
