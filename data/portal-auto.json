@@ -1,24 +1,24 @@
 {
-  "collectedAt": "2026-12-09T12:46:48.338Z",
+  "collectedAt": "2026-12-10T03:45:55.661Z",
   "sources": [
     {
       "id": "yu-news",
       "label": "영대소식",
-      "checkedAt": "2026-12-09T12:46:48.338Z",
-      "collectedAt": "2026-12-09T12:46:48.338Z",
+      "checkedAt": "2026-12-10T03:45:55.661Z",
+      "collectedAt": "2026-12-10T03:45:55.661Z",
       "state": "ok"
     },
     {
       "id": "yu-career",
       "label": "어울림",
-      "checkedAt": "2026-12-09T12:46:48.338Z",
-      "collectedAt": "2026-12-09T12:46:48.338Z",
+      "checkedAt": "2026-12-10T03:45:55.661Z",
+      "collectedAt": "2026-12-10T03:45:55.661Z",
       "state": "ok"
     },
     {
       "id": "yu-yutopia",
       "label": "유토피아",
-      "checkedAt": "2026-12-09T12:46:48.338Z",
+      "checkedAt": "2026-12-10T03:45:55.661Z",
       "collectedAt": null,
       "state": "stale"
     }
@@ -36,6 +36,38 @@
       "order": 5000
     },
     {
+      "id": "auto-yu-news-232883904",
+      "type": "news",
+      "badge": "영대소식",
+      "icon": "📢",
+      "title": "📢2026 동계방학 PLC 제어 유지보수 과정 참여학생 모집",
+      "summary": "",
+      "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=232883904",
+      "source": "영남대학교",
+      "publishedAt": "2026-12-10",
+      "hits": 226,
+      "enabled": true,
+      "auto": true,
+      "sourceId": "yu-news",
+      "order": 5001
+    },
+    {
+      "id": "auto-yu-news-232883902",
+      "type": "news",
+      "badge": "영대소식",
+      "icon": "📢",
+      "title": "[진로취업지원팀] 2026 바이브코딩 경진대회",
+      "summary": "",
+      "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=232883902",
+      "source": "영남대학교",
+      "publishedAt": "2026-12-10",
+      "hits": 307,
+      "enabled": true,
+      "auto": true,
+      "sourceId": "yu-news",
+      "order": 5002
+    },
+    {
       "id": "auto-yu-news-232869776",
       "type": "news",
       "badge": "영대소식",
@@ -45,11 +77,11 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=232869776",
       "source": "영남대학교",
       "publishedAt": "2026-12-09",
-      "hits": 495,
+      "hits": 990,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-news",
-      "order": 5001
+      "order": 5003
     },
     {
       "id": "auto-yu-news-232869769",
@@ -61,11 +93,11 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=232869769",
       "source": "영남대학교",
       "publishedAt": "2026-12-09",
-      "hits": 499,
+      "hits": 1028,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-news",
-      "order": 5002
+      "order": 5004
     },
     {
       "id": "auto-yu-news-232869767",
@@ -77,11 +109,11 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=232869767",
       "source": "영남대학교",
       "publishedAt": "2026-12-09",
-      "hits": 535,
+      "hits": 1139,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-news",
-      "order": 5003
+      "order": 5005
     },
     {
       "id": "auto-yu-news-232869762",
@@ -93,11 +125,11 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=232869762",
       "source": "영남대학교",
       "publishedAt": "2026-12-09",
-      "hits": 335,
+      "hits": 663,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-news",
-      "order": 5004
+      "order": 5006
     },
     {
       "id": "auto-yu-news-232869742",
@@ -109,11 +141,11 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=232869742",
       "source": "영남대학교",
       "publishedAt": "2026-12-09",
-      "hits": 437,
+      "hits": 879,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-news",
-      "order": 5005
+      "order": 5007
     },
     {
       "id": "auto-yu-news-232869733",
@@ -125,11 +157,11 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=232869733",
       "source": "영남대학교",
       "publishedAt": "2026-12-09",
-      "hits": 285,
+      "hits": 560,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-news",
-      "order": 5006
+      "order": 5008
     },
     {
       "id": "auto-yu-news-232869728",
@@ -141,11 +173,11 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=232869728",
       "source": "영남대학교",
       "publishedAt": "2026-12-09",
-      "hits": 521,
+      "hits": 777,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-news",
-      "order": 5007
+      "order": 5009
     },
     {
       "id": "auto-yu-news-232869265",
@@ -157,11 +189,11 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=232869265",
       "source": "영남대학교",
       "publishedAt": "2026-12-09",
-      "hits": 477,
+      "hits": 650,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-news",
-      "order": 5008
+      "order": 5010
     },
     {
       "id": "auto-yu-news-232855144",
@@ -173,11 +205,11 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=232855144",
       "source": "영남대학교",
       "publishedAt": "2026-12-08",
-      "hits": 1280,
+      "hits": 1415,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-news",
-      "order": 5009
+      "order": 5011
     },
     {
       "id": "auto-yu-news-232855140",
@@ -189,39 +221,7 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=232855140",
       "source": "영남대학교",
       "publishedAt": "2026-12-08",
-      "hits": 1030,
-      "enabled": true,
-      "auto": true,
-      "sourceId": "yu-news",
-      "order": 5010
-    },
-    {
-      "id": "auto-yu-news-232855096",
-      "type": "news",
-      "badge": "영대소식",
-      "icon": "📢",
-      "title": "2026학년도 장애인식개선교육(오프라인) 실시 안내 (12/9) [🎁10명 올리브영 1만원권!]",
-      "summary": "",
-      "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=232855096",
-      "source": "영남대학교",
-      "publishedAt": "2026-12-08",
-      "hits": 941,
-      "enabled": true,
-      "auto": true,
-      "sourceId": "yu-news",
-      "order": 5011
-    },
-    {
-      "id": "auto-yu-news-232855093",
-      "type": "news",
-      "badge": "영대소식",
-      "icon": "📢",
-      "title": "[글로벌공생HUSS]📢2027 마이크로전공 모집 사전 안내(절대평가+인터넷강의 포함)",
-      "summary": "",
-      "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=232855093",
-      "source": "영남대학교",
-      "publishedAt": "2026-12-08",
-      "hits": 942,
+      "hits": 1134,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-news",
