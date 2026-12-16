@@ -1,24 +1,24 @@
 {
-  "collectedAt": "2026-12-15T08:00:20.489Z",
+  "collectedAt": "2026-12-16T03:44:14.803Z",
   "sources": [
     {
       "id": "yu-news",
       "label": "영대소식",
-      "checkedAt": "2026-12-15T08:00:20.489Z",
-      "collectedAt": "2026-12-15T08:00:20.489Z",
+      "checkedAt": "2026-12-16T03:44:14.803Z",
+      "collectedAt": "2026-12-16T03:44:14.803Z",
       "state": "ok"
     },
     {
       "id": "yu-career",
       "label": "어울림",
-      "checkedAt": "2026-12-15T08:00:20.489Z",
-      "collectedAt": "2026-12-15T08:00:20.489Z",
+      "checkedAt": "2026-12-16T03:44:14.803Z",
+      "collectedAt": "2026-12-16T03:44:14.803Z",
       "state": "ok"
     },
     {
       "id": "yu-yutopia",
       "label": "유토피아",
-      "checkedAt": "2026-12-15T08:00:20.489Z",
+      "checkedAt": "2026-12-16T03:44:14.803Z",
       "collectedAt": null,
       "state": "stale"
     }
@@ -36,6 +36,54 @@
       "order": 5000
     },
     {
+      "id": "auto-yu-news-232969686",
+      "type": "news",
+      "badge": "영대소식",
+      "icon": "📢",
+      "title": "★2026학년도 Y형 폴리매스 재학생 핵심역량 정기진단 참여 안내★(재공지)",
+      "summary": "",
+      "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=232969686",
+      "source": "영남대학교",
+      "publishedAt": "2026-12-16",
+      "hits": 242,
+      "enabled": true,
+      "auto": true,
+      "sourceId": "yu-news",
+      "order": 5001
+    },
+    {
+      "id": "auto-yu-news-232969665",
+      "type": "news",
+      "badge": "영대소식",
+      "icon": "📢",
+      "title": "[대학혁신지원사업] 제10회 YU 사회공헌과봉사 우수 사례 공모전 결과 발표 및 시상식 일정 안내",
+      "summary": "",
+      "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=232969665",
+      "source": "영남대학교",
+      "publishedAt": "2026-12-16",
+      "hits": 290,
+      "enabled": true,
+      "auto": true,
+      "sourceId": "yu-news",
+      "order": 5002
+    },
+    {
+      "id": "auto-yu-news-232955411",
+      "type": "news",
+      "badge": "영대소식",
+      "icon": "📢",
+      "title": "[12/18(금) 마감] 2027년 동계 계절학기 한국식품산업클러스터진흥원 현장실습생 모집",
+      "summary": "",
+      "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=232955411",
+      "source": "영남대학교",
+      "publishedAt": "2026-12-15",
+      "hits": 959,
+      "enabled": true,
+      "auto": true,
+      "sourceId": "yu-news",
+      "order": 5003
+    },
+    {
       "id": "auto-yu-news-232955408",
       "type": "news",
       "badge": "영대소식",
@@ -45,11 +93,11 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=232955408",
       "source": "영남대학교",
       "publishedAt": "2026-12-15",
-      "hits": 14,
+      "hits": 948,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-news",
-      "order": 5001
+      "order": 5004
     },
     {
       "id": "auto-yu-news-232955389",
@@ -61,11 +109,11 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=232955389",
       "source": "영남대학교",
       "publishedAt": "2026-12-15",
-      "hits": 220,
+      "hits": 1210,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-news",
-      "order": 5002
+      "order": 5005
     },
     {
       "id": "auto-yu-news-232955388",
@@ -77,11 +125,11 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=232955388",
       "source": "영남대학교",
       "publishedAt": "2026-12-15",
-      "hits": 241,
+      "hits": 1089,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-news",
-      "order": 5003
+      "order": 5006
     },
     {
       "id": "auto-yu-news-232955386",
@@ -93,11 +141,11 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=232955386",
       "source": "영남대학교",
       "publishedAt": "2026-12-15",
-      "hits": 187,
+      "hits": 1085,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-news",
-      "order": 5004
+      "order": 5007
     },
     {
       "id": "auto-yu-news-232955347",
@@ -109,11 +157,11 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=232955347",
       "source": "영남대학교",
       "publishedAt": "2026-12-15",
-      "hits": 535,
+      "hits": 1025,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-news",
-      "order": 5005
+      "order": 5008
     },
     {
       "id": "auto-yu-news-232955340",
@@ -125,11 +173,11 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=232955340",
       "source": "영남대학교",
       "publishedAt": "2026-12-15",
-      "hits": 493,
+      "hits": 772,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-news",
-      "order": 5006
+      "order": 5009
     },
     {
       "id": "auto-yu-news-232955338",
@@ -141,11 +189,11 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=232955338",
       "source": "영남대학교",
       "publishedAt": "2026-12-15",
-      "hits": 651,
+      "hits": 997,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-news",
-      "order": 5007
+      "order": 5010
     },
     {
       "id": "auto-yu-news-232941081",
@@ -157,11 +205,11 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=232941081",
       "source": "영남대학교",
       "publishedAt": "2026-12-14",
-      "hits": 941,
+      "hits": 1190,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-news",
-      "order": 5008
+      "order": 5011
     },
     {
       "id": "auto-yu-news-232941080",
@@ -173,55 +221,7 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=232941080",
       "source": "영남대학교",
       "publishedAt": "2026-12-14",
-      "hits": 1124,
-      "enabled": true,
-      "auto": true,
-      "sourceId": "yu-news",
-      "order": 5009
-    },
-    {
-      "id": "auto-yu-news-232941076",
-      "type": "news",
-      "badge": "영대소식",
-      "icon": "📢",
-      "title": "2026학년도 하반기 해외MOOC 이수증 제출 안내 (신청자 학점인정을 위한 필독사항)",
-      "summary": "",
-      "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=232941076",
-      "source": "영남대학교",
-      "publishedAt": "2026-12-14",
-      "hits": 958,
-      "enabled": true,
-      "auto": true,
-      "sourceId": "yu-news",
-      "order": 5010
-    },
-    {
-      "id": "auto-yu-news-232941053",
-      "type": "news",
-      "badge": "영대소식",
-      "icon": "📢",
-      "title": "📢 2027 부·복수전공 사전 모집 안내(절대평가+인터넷강의+해외 프로그램 참가 우대 등)",
-      "summary": "",
-      "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=232941053",
-      "source": "영남대학교",
-      "publishedAt": "2026-12-14",
-      "hits": 1138,
-      "enabled": true,
-      "auto": true,
-      "sourceId": "yu-news",
-      "order": 5011
-    },
-    {
-      "id": "auto-yu-news-232941032",
-      "type": "news",
-      "badge": "영대소식",
-      "icon": "📢",
-      "title": "★ 2026학년도 동계 집중어학캠프 모집 안내 ★",
-      "summary": "",
-      "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=232941032",
-      "source": "영남대학교",
-      "publishedAt": "2026-12-14",
-      "hits": 1092,
+      "hits": 1570,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-news",
