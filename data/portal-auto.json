@@ -1,24 +1,24 @@
 {
-  "collectedAt": "2026-12-16T22:38:24.104Z",
+  "collectedAt": "2026-12-17T02:50:18.206Z",
   "sources": [
     {
       "id": "yu-news",
       "label": "영대소식",
-      "checkedAt": "2026-12-16T22:38:24.104Z",
-      "collectedAt": "2026-12-16T22:38:24.104Z",
+      "checkedAt": "2026-12-17T02:50:18.206Z",
+      "collectedAt": "2026-12-17T02:50:18.206Z",
       "state": "ok"
     },
     {
       "id": "yu-career",
       "label": "어울림",
-      "checkedAt": "2026-12-16T22:38:24.104Z",
-      "collectedAt": "2026-12-16T22:38:24.104Z",
+      "checkedAt": "2026-12-17T02:50:18.206Z",
+      "collectedAt": "2026-12-17T02:50:18.206Z",
       "state": "ok"
     },
     {
       "id": "yu-yutopia",
       "label": "유토피아",
-      "checkedAt": "2026-12-16T22:38:24.104Z",
+      "checkedAt": "2026-12-17T02:50:18.206Z",
       "collectedAt": null,
       "state": "stale"
     }
@@ -36,6 +36,22 @@
       "order": 5000
     },
     {
+      "id": "auto-yu-news-232984015",
+      "type": "news",
+      "badge": "영대소식",
+      "icon": "📢",
+      "title": "📢 자기소개서 & 모의면접 커스터마이징 캠프 참여자 모집",
+      "summary": "",
+      "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=232984015",
+      "source": "영남대학교",
+      "publishedAt": "2026-12-17",
+      "hits": 8,
+      "enabled": true,
+      "auto": true,
+      "sourceId": "yu-news",
+      "order": 5001
+    },
+    {
       "id": "auto-yu-news-232969728",
       "type": "news",
       "badge": "영대소식",
@@ -45,11 +61,11 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=232969728",
       "source": "영남대학교",
       "publishedAt": "2026-12-16",
-      "hits": 1116,
+      "hits": 1291,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-news",
-      "order": 5001
+      "order": 5002
     },
     {
       "id": "auto-yu-news-232969713",
@@ -61,11 +77,11 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=232969713",
       "source": "영남대학교",
       "publishedAt": "2026-12-16",
-      "hits": 948,
+      "hits": 1099,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-news",
-      "order": 5002
+      "order": 5003
     },
     {
       "id": "auto-yu-news-232969711",
@@ -77,11 +93,11 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=232969711",
       "source": "영남대학교",
       "publishedAt": "2026-12-16",
-      "hits": 713,
+      "hits": 814,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-news",
-      "order": 5003
+      "order": 5004
     },
     {
       "id": "auto-yu-news-232969709",
@@ -93,11 +109,11 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=232969709",
       "source": "영남대학교",
       "publishedAt": "2026-12-16",
-      "hits": 829,
+      "hits": 950,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-news",
-      "order": 5004
+      "order": 5005
     },
     {
       "id": "auto-yu-news-232969700",
@@ -109,11 +125,11 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=232969700",
       "source": "영남대학교",
       "publishedAt": "2026-12-16",
-      "hits": 1005,
+      "hits": 1136,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-news",
-      "order": 5005
+      "order": 5006
     },
     {
       "id": "auto-yu-news-232969699",
@@ -125,11 +141,11 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=232969699",
       "source": "영남대학교",
       "publishedAt": "2026-12-16",
-      "hits": 799,
+      "hits": 902,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-news",
-      "order": 5006
+      "order": 5007
     },
     {
       "id": "auto-yu-news-232969697",
@@ -141,11 +157,11 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=232969697",
       "source": "영남대학교",
       "publishedAt": "2026-12-16",
-      "hits": 582,
+      "hits": 636,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-news",
-      "order": 5007
+      "order": 5008
     },
     {
       "id": "auto-yu-news-232969690",
@@ -157,11 +173,11 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=232969690",
       "source": "영남대학교",
       "publishedAt": "2026-12-16",
-      "hits": 576,
+      "hits": 614,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-news",
-      "order": 5008
+      "order": 5009
     },
     {
       "id": "auto-yu-news-232969686",
@@ -173,11 +189,11 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=232969686",
       "source": "영남대학교",
       "publishedAt": "2026-12-16",
-      "hits": 815,
+      "hits": 852,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-news",
-      "order": 5009
+      "order": 5010
     },
     {
       "id": "auto-yu-news-232969665",
@@ -189,11 +205,11 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=232969665",
       "source": "영남대학교",
       "publishedAt": "2026-12-16",
-      "hits": 833,
+      "hits": 869,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-news",
-      "order": 5010
+      "order": 5011
     },
     {
       "id": "auto-yu-news-232955411",
@@ -205,23 +221,7 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=232955411",
       "source": "영남대학교",
       "publishedAt": "2026-12-15",
-      "hits": 1263,
-      "enabled": true,
-      "auto": true,
-      "sourceId": "yu-news",
-      "order": 5011
-    },
-    {
-      "id": "auto-yu-news-232955408",
-      "type": "news",
-      "badge": "영대소식",
-      "icon": "📢",
-      "title": "[12/16(수) 마감] 아바코 2026-겨울학기 국내 표준현장실습학기제 참여학생 모집",
-      "summary": "",
-      "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=232955408",
-      "source": "영남대학교",
-      "publishedAt": "2026-12-15",
-      "hits": 1205,
+      "hits": 1302,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-news",
