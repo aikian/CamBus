@@ -1,24 +1,24 @@
 {
-  "collectedAt": "2026-12-18T05:55:48.211Z",
+  "collectedAt": "2026-12-18T12:45:04.510Z",
   "sources": [
     {
       "id": "yu-news",
       "label": "영대소식",
-      "checkedAt": "2026-12-18T05:55:48.211Z",
-      "collectedAt": "2026-12-18T05:55:48.211Z",
+      "checkedAt": "2026-12-18T12:45:04.510Z",
+      "collectedAt": "2026-12-18T12:45:04.510Z",
       "state": "ok"
     },
     {
       "id": "yu-career",
       "label": "어울림",
-      "checkedAt": "2026-12-18T05:55:48.211Z",
-      "collectedAt": "2026-12-18T05:55:48.211Z",
+      "checkedAt": "2026-12-18T12:45:04.510Z",
+      "collectedAt": "2026-12-18T12:45:04.510Z",
       "state": "ok"
     },
     {
       "id": "yu-yutopia",
       "label": "유토피아",
-      "checkedAt": "2026-12-18T05:55:48.211Z",
+      "checkedAt": "2026-12-18T12:45:04.510Z",
       "collectedAt": null,
       "state": "stale"
     }
@@ -58,6 +58,38 @@
       "order": 5002
     },
     {
+      "id": "auto-yu-news-232998329",
+      "type": "news",
+      "badge": "영대소식",
+      "icon": "📢",
+      "title": "[재게시][💝현장실습 사전교육] 2026-겨울학기 및 2027-1학기 국내 현장실습학기제 참여학생 사전교육 안내",
+      "summary": "",
+      "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=232998329",
+      "source": "영남대학교",
+      "publishedAt": "2026-12-18",
+      "hits": 158,
+      "enabled": true,
+      "auto": true,
+      "sourceId": "yu-news",
+      "order": 5003
+    },
+    {
+      "id": "auto-yu-news-232998321",
+      "type": "news",
+      "badge": "영대소식",
+      "icon": "📢",
+      "title": "[한국장학재단 창업기숙사 홍보] 2027년 창업기숙사 입주생 모집(주거공간 및 프로그램 무상 제공)",
+      "summary": "",
+      "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=232998321",
+      "source": "영남대학교",
+      "publishedAt": "2026-12-18",
+      "hits": 620,
+      "enabled": true,
+      "auto": true,
+      "sourceId": "yu-news",
+      "order": 5004
+    },
+    {
       "id": "auto-yu-news-232998312",
       "type": "news",
       "badge": "영대소식",
@@ -67,11 +99,11 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=232998312",
       "source": "영남대학교",
       "publishedAt": "2026-12-18",
-      "hits": 181,
+      "hits": 1067,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-news",
-      "order": 5003
+      "order": 5005
     },
     {
       "id": "auto-yu-news-232998306",
@@ -83,11 +115,11 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=232998306",
       "source": "영남대학교",
       "publishedAt": "2026-12-18",
-      "hits": 210,
+      "hits": 921,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-news",
-      "order": 5004
+      "order": 5006
     },
     {
       "id": "auto-yu-news-232998305",
@@ -99,11 +131,11 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=232998305",
       "source": "영남대학교",
       "publishedAt": "2026-12-18",
-      "hits": 335,
+      "hits": 965,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-news",
-      "order": 5005
+      "order": 5007
     },
     {
       "id": "auto-yu-news-232998296",
@@ -115,11 +147,11 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=232998296",
       "source": "영남대학교",
       "publishedAt": "2026-12-18",
-      "hits": 532,
+      "hits": 970,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-news",
-      "order": 5006
+      "order": 5008
     },
     {
       "id": "auto-yu-news-232998292",
@@ -131,11 +163,11 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=232998292",
       "source": "영남대학교",
       "publishedAt": "2026-12-18",
-      "hits": 537,
+      "hits": 905,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-news",
-      "order": 5007
+      "order": 5009
     },
     {
       "id": "auto-yu-news-232998290",
@@ -147,11 +179,11 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=232998290",
       "source": "영남대학교",
       "publishedAt": "2026-12-18",
-      "hits": 571,
+      "hits": 976,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-news",
-      "order": 5008
+      "order": 5010
     },
     {
       "id": "auto-yu-news-232984015",
@@ -163,11 +195,11 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=232984015",
       "source": "영남대학교",
       "publishedAt": "2026-12-17",
-      "hits": 1261,
+      "hits": 1573,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-news",
-      "order": 5009
+      "order": 5011
     },
     {
       "id": "auto-yu-news-232969728",
@@ -179,11 +211,11 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=232969728",
       "source": "영남대학교",
       "publishedAt": "2026-12-16",
-      "hits": 2520,
+      "hits": 2870,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-news",
-      "order": 5010
+      "order": 5012
     },
     {
       "id": "auto-yu-news-232969713",
@@ -195,11 +227,11 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=232969713",
       "source": "영남대학교",
       "publishedAt": "2026-12-16",
-      "hits": 2127,
+      "hits": 2441,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-news",
-      "order": 5011
+      "order": 5013
     },
     {
       "id": "auto-yu-news-232969711",
@@ -211,39 +243,7 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=232969711",
       "source": "영남대학교",
       "publishedAt": "2026-12-16",
-      "hits": 1627,
-      "enabled": true,
-      "auto": true,
-      "sourceId": "yu-news",
-      "order": 5012
-    },
-    {
-      "id": "auto-yu-news-232969709",
-      "type": "news",
-      "badge": "영대소식",
-      "icon": "📢",
-      "title": "[앵커-REGO레전드] 제2회 레전드50+ 기업수요 문제해결 신소재 AI 경진대회 참가자 모집",
-      "summary": "",
-      "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=232969709",
-      "source": "영남대학교",
-      "publishedAt": "2026-12-16",
-      "hits": 1861,
-      "enabled": true,
-      "auto": true,
-      "sourceId": "yu-news",
-      "order": 5013
-    },
-    {
-      "id": "auto-yu-news-232969700",
-      "type": "news",
-      "badge": "영대소식",
-      "icon": "📢",
-      "title": "[진로취업지원팀] 2026학년도 동계방학 대기업 및 공기업 직무적성검사 통합특강 참여자 모집",
-      "summary": "",
-      "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=232969700",
-      "source": "영남대학교",
-      "publishedAt": "2026-12-16",
-      "hits": 2094,
+      "hits": 1886,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-news",
