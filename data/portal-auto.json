@@ -1,24 +1,24 @@
 {
-  "collectedAt": "2026-12-18T00:35:00.918Z",
+  "collectedAt": "2026-12-18T05:55:48.211Z",
   "sources": [
     {
       "id": "yu-news",
       "label": "영대소식",
-      "checkedAt": "2026-12-18T00:35:00.918Z",
-      "collectedAt": "2026-12-18T00:35:00.918Z",
+      "checkedAt": "2026-12-18T05:55:48.211Z",
+      "collectedAt": "2026-12-18T05:55:48.211Z",
       "state": "ok"
     },
     {
       "id": "yu-career",
       "label": "어울림",
-      "checkedAt": "2026-12-18T00:35:00.918Z",
-      "collectedAt": "2026-12-18T00:35:00.918Z",
+      "checkedAt": "2026-12-18T05:55:48.211Z",
+      "collectedAt": "2026-12-18T05:55:48.211Z",
       "state": "ok"
     },
     {
       "id": "yu-yutopia",
       "label": "유토피아",
-      "checkedAt": "2026-12-18T00:35:00.918Z",
+      "checkedAt": "2026-12-18T05:55:48.211Z",
       "collectedAt": null,
       "state": "stale"
     }
@@ -36,6 +36,92 @@
       "order": 5000
     },
     {
+      "id": "auto-yu-career-0d06d8b2fa411c6a",
+      "type": "career",
+      "badge": "어울림",
+      "source": "영남대학교 어울림",
+      "url": "https://join.yu.ac.kr/front_new/index.php?g_page=job&m_page=job02&act=job.comp.view&idx=64120&page=1&type_business=&job_series=&first_date=&last_date=&i_major=&h_list=y&skey=&sword=&view_key=jop_cycc",
+      "title": "공사관리담당,클린룸설계담당,공사…",
+      "publishedAt": "2026-12-27",
+      "sourceId": "yu-career",
+      "order": 5001
+    },
+    {
+      "id": "auto-yu-career-7f239efc4573c88f",
+      "type": "career",
+      "badge": "어울림",
+      "source": "영남대학교 어울림",
+      "url": "https://join.yu.ac.kr/front_new/index.php?g_page=job&m_page=job02&act=job.comp.view&idx=64121&page=1&type_business=&job_series=&first_date=&last_date=&i_major=&h_list=y&skey=&sword=&view_key=jop_cycc",
+      "title": "경영기획 등",
+      "publishedAt": "2026-12-24",
+      "sourceId": "yu-career",
+      "order": 5002
+    },
+    {
+      "id": "auto-yu-news-232998312",
+      "type": "news",
+      "badge": "영대소식",
+      "icon": "📢",
+      "title": "[학생지원팀] 2027년 1월 YU 학생 문화 행사 - 영화 <어벤저스 : 둠스데이> 관람 안내",
+      "summary": "",
+      "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=232998312",
+      "source": "영남대학교",
+      "publishedAt": "2026-12-18",
+      "hits": 181,
+      "enabled": true,
+      "auto": true,
+      "sourceId": "yu-news",
+      "order": 5003
+    },
+    {
+      "id": "auto-yu-news-232998306",
+      "type": "news",
+      "badge": "영대소식",
+      "icon": "📢",
+      "title": "{재게시] 2026학년도 제안제도 시행 안내(~12/31)",
+      "summary": "",
+      "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=232998306",
+      "source": "영남대학교",
+      "publishedAt": "2026-12-18",
+      "hits": 210,
+      "enabled": true,
+      "auto": true,
+      "sourceId": "yu-news",
+      "order": 5004
+    },
+    {
+      "id": "auto-yu-news-232998305",
+      "type": "news",
+      "badge": "영대소식",
+      "icon": "📢",
+      "title": "★ 2027년 1월 단기 외국어특강 수강생 모집 ★",
+      "summary": "",
+      "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=232998305",
+      "source": "영남대학교",
+      "publishedAt": "2026-12-18",
+      "hits": 335,
+      "enabled": true,
+      "auto": true,
+      "sourceId": "yu-news",
+      "order": 5005
+    },
+    {
+      "id": "auto-yu-news-232998296",
+      "type": "news",
+      "badge": "영대소식",
+      "icon": "📢",
+      "title": "[12/20(일) 모집연장] 🌍(주)어트랙트 2026-겨울학기 및 2027-1학기 국내 표준현장실습학기제 참여학생 모집",
+      "summary": "",
+      "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=232998296",
+      "source": "영남대학교",
+      "publishedAt": "2026-12-18",
+      "hits": 532,
+      "enabled": true,
+      "auto": true,
+      "sourceId": "yu-news",
+      "order": 5006
+    },
+    {
       "id": "auto-yu-news-232998292",
       "type": "news",
       "badge": "영대소식",
@@ -45,11 +131,11 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=232998292",
       "source": "영남대학교",
       "publishedAt": "2026-12-18",
-      "hits": 6,
+      "hits": 537,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-news",
-      "order": 5001
+      "order": 5007
     },
     {
       "id": "auto-yu-news-232998290",
@@ -61,11 +147,11 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=232998290",
       "source": "영남대학교",
       "publishedAt": "2026-12-18",
-      "hits": 31,
+      "hits": 571,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-news",
-      "order": 5002
+      "order": 5008
     },
     {
       "id": "auto-yu-news-232984015",
@@ -77,11 +163,11 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=232984015",
       "source": "영남대학교",
       "publishedAt": "2026-12-17",
-      "hits": 1040,
+      "hits": 1261,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-news",
-      "order": 5003
+      "order": 5009
     },
     {
       "id": "auto-yu-news-232969728",
@@ -93,11 +179,11 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=232969728",
       "source": "영남대학교",
       "publishedAt": "2026-12-16",
-      "hits": 2206,
+      "hits": 2520,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-news",
-      "order": 5004
+      "order": 5010
     },
     {
       "id": "auto-yu-news-232969713",
@@ -109,11 +195,11 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=232969713",
       "source": "영남대학교",
       "publishedAt": "2026-12-16",
-      "hits": 1834,
+      "hits": 2127,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-news",
-      "order": 5005
+      "order": 5011
     },
     {
       "id": "auto-yu-news-232969711",
@@ -125,11 +211,11 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=232969711",
       "source": "영남대학교",
       "publishedAt": "2026-12-16",
-      "hits": 1470,
+      "hits": 1627,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-news",
-      "order": 5006
+      "order": 5012
     },
     {
       "id": "auto-yu-news-232969709",
@@ -141,11 +227,11 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=232969709",
       "source": "영남대학교",
       "publishedAt": "2026-12-16",
-      "hits": 1650,
+      "hits": 1861,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-news",
-      "order": 5007
+      "order": 5013
     },
     {
       "id": "auto-yu-news-232969700",
@@ -157,75 +243,11 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=232969700",
       "source": "영남대학교",
       "publishedAt": "2026-12-16",
-      "hits": 1863,
+      "hits": 2094,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-news",
-      "order": 5008
-    },
-    {
-      "id": "auto-yu-news-232969699",
-      "type": "news",
-      "badge": "영대소식",
-      "icon": "📢",
-      "title": "교내 정전 일정 안내 및 협조 요청",
-      "summary": "",
-      "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=232969699",
-      "source": "영남대학교",
-      "publishedAt": "2026-12-16",
-      "hits": 1522,
-      "enabled": true,
-      "auto": true,
-      "sourceId": "yu-news",
-      "order": 5009
-    },
-    {
-      "id": "auto-yu-news-232969697",
-      "type": "news",
-      "badge": "영대소식",
-      "icon": "📢",
-      "title": "(수료 기준 완화) 2026학년도 2학기 동계방학 마음건강증진 프로그램 실시 (OT 날짜 변경)",
-      "summary": "",
-      "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=232969697",
-      "source": "영남대학교",
-      "publishedAt": "2026-12-16",
-      "hits": 1137,
-      "enabled": true,
-      "auto": true,
-      "sourceId": "yu-news",
-      "order": 5010
-    },
-    {
-      "id": "auto-yu-news-232969690",
-      "type": "news",
-      "badge": "영대소식",
-      "icon": "📢",
-      "title": "📢영남대 스포츠 홍보단 신입 부원을 모집합니다! (Part 1. 축구/육상/레슬링)",
-      "summary": "",
-      "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=232969690",
-      "source": "영남대학교",
-      "publishedAt": "2026-12-16",
-      "hits": 1193,
-      "enabled": true,
-      "auto": true,
-      "sourceId": "yu-news",
-      "order": 5011
-    },
-    {
-      "id": "auto-yu-news-232969686",
-      "type": "news",
-      "badge": "영대소식",
-      "icon": "📢",
-      "title": "★2026학년도 Y형 폴리매스 재학생 핵심역량 정기진단 참여 안내★(재공지)",
-      "summary": "",
-      "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=232969686",
-      "source": "영남대학교",
-      "publishedAt": "2026-12-16",
-      "hits": 1487,
-      "enabled": true,
-      "auto": true,
-      "sourceId": "yu-news",
-      "order": 5012
+      "order": 5014
     }
   ]
 }
