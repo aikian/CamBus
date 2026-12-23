@@ -1,24 +1,24 @@
 {
-  "collectedAt": "2026-12-23T07:54:18.090Z",
+  "collectedAt": "2026-12-23T15:47:39.921Z",
   "sources": [
     {
       "id": "yu-news",
       "label": "영대소식",
-      "checkedAt": "2026-12-23T07:54:18.090Z",
-      "collectedAt": "2026-12-23T07:54:18.090Z",
+      "checkedAt": "2026-12-23T15:47:39.921Z",
+      "collectedAt": "2026-12-23T15:47:39.921Z",
       "state": "ok"
     },
     {
       "id": "yu-career",
       "label": "어울림",
-      "checkedAt": "2026-12-23T07:54:18.090Z",
-      "collectedAt": "2026-12-23T07:54:18.090Z",
+      "checkedAt": "2026-12-23T15:47:39.921Z",
+      "collectedAt": "2026-12-23T15:47:39.921Z",
       "state": "ok"
     },
     {
       "id": "yu-yutopia",
       "label": "유토피아",
-      "checkedAt": "2026-12-23T07:54:18.090Z",
+      "checkedAt": "2026-12-23T15:47:39.921Z",
       "collectedAt": null,
       "state": "stale"
     }
@@ -80,6 +80,22 @@
       "order": 5004
     },
     {
+      "id": "auto-yu-news-233069711",
+      "type": "news",
+      "badge": "영대소식",
+      "icon": "📢",
+      "title": "[🚨현장실습] 2026학년도 겨울학기 국내 현장실습학기제 현장실습생 모집 안내",
+      "summary": "",
+      "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=233069711",
+      "source": "영남대학교",
+      "publishedAt": "2026-12-23",
+      "hits": 196,
+      "enabled": true,
+      "auto": true,
+      "sourceId": "yu-news",
+      "order": 5005
+    },
+    {
       "id": "auto-yu-news-233069644",
       "type": "news",
       "badge": "영대소식",
@@ -89,11 +105,11 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=233069644",
       "source": "영남대학교",
       "publishedAt": "2026-12-23",
-      "hits": 680,
+      "hits": 1035,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-news",
-      "order": 5005
+      "order": 5006
     },
     {
       "id": "auto-yu-news-233069636",
@@ -105,11 +121,11 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=233069636",
       "source": "영남대학교",
       "publishedAt": "2026-12-23",
-      "hits": 773,
+      "hits": 1070,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-news",
-      "order": 5006
+      "order": 5007
     },
     {
       "id": "auto-yu-news-233069628",
@@ -121,11 +137,11 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=233069628",
       "source": "영남대학교",
       "publishedAt": "2026-12-23",
-      "hits": 519,
+      "hits": 735,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-news",
-      "order": 5007
+      "order": 5008
     },
     {
       "id": "auto-yu-news-233041116",
@@ -137,11 +153,11 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=233041116",
       "source": "영남대학교",
       "publishedAt": "2026-12-21",
-      "hits": 2191,
+      "hits": 2575,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-news",
-      "order": 5008
+      "order": 5009
     },
     {
       "id": "auto-yu-news-233041113",
@@ -153,11 +169,11 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=233041113",
       "source": "영남대학교",
       "publishedAt": "2026-12-21",
-      "hits": 1715,
+      "hits": 2076,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-news",
-      "order": 5009
+      "order": 5010
     },
     {
       "id": "auto-yu-news-233041107",
@@ -169,11 +185,11 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=233041107",
       "source": "영남대학교",
       "publishedAt": "2026-12-21",
-      "hits": 1758,
+      "hits": 2123,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-news",
-      "order": 5010
+      "order": 5011
     },
     {
       "id": "auto-yu-news-233041105",
@@ -185,11 +201,11 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=233041105",
       "source": "영남대학교",
       "publishedAt": "2026-12-21",
-      "hits": 2195,
+      "hits": 2572,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-news",
-      "order": 5011
+      "order": 5012
     },
     {
       "id": "auto-yu-news-233041097",
@@ -201,11 +217,11 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=233041097",
       "source": "영남대학교",
       "publishedAt": "2026-12-21",
-      "hits": 2250,
+      "hits": 2613,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-news",
-      "order": 5012
+      "order": 5013
     },
     {
       "id": "auto-yu-news-233041089",
@@ -217,11 +233,11 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=233041089",
       "source": "영남대학교",
       "publishedAt": "2026-12-21",
-      "hits": 2067,
+      "hits": 2392,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-news",
-      "order": 5013
+      "order": 5014
     },
     {
       "id": "auto-yu-news-233041085",
@@ -233,11 +249,11 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=233041085",
       "source": "영남대학교",
       "publishedAt": "2026-12-21",
-      "hits": 1531,
+      "hits": 1830,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-news",
-      "order": 5014
+      "order": 5015
     },
     {
       "id": "auto-yu-news-233041081",
@@ -249,23 +265,7 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=233041081",
       "source": "영남대학교",
       "publishedAt": "2026-12-21",
-      "hits": 1557,
-      "enabled": true,
-      "auto": true,
-      "sourceId": "yu-news",
-      "order": 5015
-    },
-    {
-      "id": "auto-yu-news-233041080",
-      "type": "news",
-      "badge": "영대소식",
-      "icon": "📢",
-      "title": "[학생지원팀 - 신청 안내] YU 학생 문화 행사 - 영화 <어벤저스 : 둠스데이> 관람 안내",
-      "summary": "",
-      "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=233041080",
-      "source": "영남대학교",
-      "publishedAt": "2026-12-21",
-      "hits": 2089,
+      "hits": 1869,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-news",
