@@ -1,24 +1,24 @@
 {
-  "collectedAt": "2026-12-24T01:55:57.951Z",
+  "collectedAt": "2026-12-24T08:51:36.616Z",
   "sources": [
     {
       "id": "yu-news",
       "label": "영대소식",
-      "checkedAt": "2026-12-24T01:55:57.951Z",
-      "collectedAt": "2026-12-24T01:55:57.951Z",
+      "checkedAt": "2026-12-24T08:51:36.616Z",
+      "collectedAt": "2026-12-24T08:51:36.616Z",
       "state": "ok"
     },
     {
       "id": "yu-career",
       "label": "어울림",
-      "checkedAt": "2026-12-24T01:55:57.951Z",
-      "collectedAt": "2026-12-24T01:55:57.951Z",
+      "checkedAt": "2026-12-24T08:51:36.616Z",
+      "collectedAt": "2026-12-24T08:51:36.616Z",
       "state": "ok"
     },
     {
       "id": "yu-yutopia",
       "label": "유토피아",
-      "checkedAt": "2026-12-24T01:55:57.951Z",
+      "checkedAt": "2026-12-24T08:51:36.616Z",
       "collectedAt": null,
       "state": "stale"
     }
@@ -47,6 +47,17 @@
       "order": 5001
     },
     {
+      "id": "auto-yu-career-9727b00e6cd0dc2f",
+      "type": "career",
+      "badge": "어울림",
+      "source": "영남대학교 어울림",
+      "url": "https://join.yu.ac.kr/front_new/index.php?g_page=job&m_page=job02&act=job.comp.view&idx=64154&page=1&type_business=&job_series=&first_date=&last_date=&i_major=&h_list=y&skey=&sword=&view_key=jop_cycc",
+      "title": "아진산업(주)",
+      "publishedAt": "2026-12-29",
+      "sourceId": "yu-career",
+      "order": 5002
+    },
+    {
       "id": "auto-yu-career-3a0e906ecd85c63e",
       "type": "career",
       "badge": "어울림",
@@ -55,7 +66,18 @@
       "title": "MLCC 사업부 사무기술직 (생산…",
       "publishedAt": "2026-12-29",
       "sourceId": "yu-career",
-      "order": 5002
+      "order": 5003
+    },
+    {
+      "id": "auto-yu-career-4a5d005c8bc9ce08",
+      "type": "career",
+      "badge": "어울림",
+      "source": "영남대학교 어울림",
+      "url": "https://join.yu.ac.kr/front_new/index.php?g_page=job&m_page=job02&act=job.comp.view&idx=64153&page=1&type_business=&job_series=&first_date=&last_date=&i_major=&h_list=y&skey=&sword=&view_key=jop_cycc",
+      "title": "평화홀딩스",
+      "publishedAt": "2026-12-27",
+      "sourceId": "yu-career",
+      "order": 5004
     },
     {
       "id": "auto-yu-career-0d06d8b2fa411c6a",
@@ -66,7 +88,119 @@
       "title": "공사관리담당,클린룸설계담당,공사…",
       "publishedAt": "2026-12-27",
       "sourceId": "yu-career",
-      "order": 5003
+      "order": 5005
+    },
+    {
+      "id": "auto-yu-news-233084005",
+      "type": "news",
+      "badge": "영대소식",
+      "icon": "📢",
+      "title": "🚗...접수중 [2026 동계방학 미래모빌리티 서류·면접스킬 트레이닝]",
+      "summary": "",
+      "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=233084005",
+      "source": "영남대학교",
+      "publishedAt": "2026-12-24",
+      "hits": 176,
+      "enabled": true,
+      "auto": true,
+      "sourceId": "yu-news",
+      "order": 5006
+    },
+    {
+      "id": "auto-yu-news-233084003",
+      "type": "news",
+      "badge": "영대소식",
+      "icon": "📢",
+      "title": "[학생모집_12/27-28 신청마감] (주)화신, 타이코에이엠피(주), 발레오전장시스템코리아(주) 2026-겨울+2027-1 현장실습생 모집 안내",
+      "summary": "",
+      "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=233084003",
+      "source": "영남대학교",
+      "publishedAt": "2026-12-24",
+      "hits": 270,
+      "enabled": true,
+      "auto": true,
+      "sourceId": "yu-news",
+      "order": 5007
+    },
+    {
+      "id": "auto-yu-news-233084002",
+      "type": "news",
+      "badge": "영대소식",
+      "icon": "📢",
+      "title": "[재게시]🍀2026 동계방학 R 데이터분석 & 생산관리운영 실무교육🍀",
+      "summary": "",
+      "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=233084002",
+      "source": "영남대학교",
+      "publishedAt": "2026-12-24",
+      "hits": 189,
+      "enabled": true,
+      "auto": true,
+      "sourceId": "yu-news",
+      "order": 5008
+    },
+    {
+      "id": "auto-yu-news-233083989",
+      "type": "news",
+      "badge": "영대소식",
+      "icon": "📢",
+      "title": "[생활관] 2027학년도 생활관생 모집 안내",
+      "summary": "",
+      "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=233083989",
+      "source": "영남대학교",
+      "publishedAt": "2026-12-24",
+      "hits": 429,
+      "enabled": true,
+      "auto": true,
+      "sourceId": "yu-news",
+      "order": 5009
+    },
+    {
+      "id": "auto-yu-news-233083975",
+      "type": "news",
+      "badge": "영대소식",
+      "icon": "📢",
+      "title": "[학생상담센터] 동계방학 온라인 진로 특강 💻✨",
+      "summary": "",
+      "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=233083975",
+      "source": "영남대학교",
+      "publishedAt": "2026-12-24",
+      "hits": 521,
+      "enabled": true,
+      "auto": true,
+      "sourceId": "yu-news",
+      "order": 5010
+    },
+    {
+      "id": "auto-yu-news-233083973",
+      "type": "news",
+      "badge": "영대소식",
+      "icon": "📢",
+      "title": "[학생상담센터] 동계방학 진로 집단상담(🪴테라리움, 💐플라워박스, 🕯️분노 캔들 활용)",
+      "summary": "",
+      "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=233083973",
+      "source": "영남대학교",
+      "publishedAt": "2026-12-24",
+      "hits": 476,
+      "enabled": true,
+      "auto": true,
+      "sourceId": "yu-news",
+      "order": 5011
+    },
+    {
+      "id": "auto-yu-news-233083971",
+      "type": "news",
+      "badge": "영대소식",
+      "icon": "📢",
+      "title": "[재게시] 2026학년도 교육수요자 만족도 조사 실시 안내(일정: 2026.11.24.(화) ~ 2027.01.26.(화))",
+      "summary": "",
+      "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=233083971",
+      "source": "영남대학교",
+      "publishedAt": "2026-12-24",
+      "hits": 494,
+      "enabled": true,
+      "auto": true,
+      "sourceId": "yu-news",
+      "order": 5012
     },
     {
       "id": "auto-yu-career-7f239efc4573c88f",
@@ -77,7 +211,7 @@
       "title": "경영기획 등",
       "publishedAt": "2026-12-24",
       "sourceId": "yu-career",
-      "order": 5004
+      "order": 5013
     },
     {
       "id": "auto-yu-news-233069711",
@@ -89,11 +223,11 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=233069711",
       "source": "영남대학교",
       "publishedAt": "2026-12-23",
-      "hits": 762,
+      "hits": 1111,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-news",
-      "order": 5005
+      "order": 5014
     },
     {
       "id": "auto-yu-news-233069644",
@@ -105,11 +239,11 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=233069644",
       "source": "영남대학교",
       "publishedAt": "2026-12-23",
-      "hits": 1242,
+      "hits": 1603,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-news",
-      "order": 5006
+      "order": 5015
     },
     {
       "id": "auto-yu-news-233069636",
@@ -121,11 +255,11 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=233069636",
       "source": "영남대학교",
       "publishedAt": "2026-12-23",
-      "hits": 1362,
+      "hits": 1731,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-news",
-      "order": 5007
+      "order": 5016
     },
     {
       "id": "auto-yu-news-233069628",
@@ -137,11 +271,11 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=233069628",
       "source": "영남대학교",
       "publishedAt": "2026-12-23",
-      "hits": 876,
+      "hits": 1247,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-news",
-      "order": 5008
+      "order": 5017
     },
     {
       "id": "auto-yu-news-233041116",
@@ -153,123 +287,11 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=233041116",
       "source": "영남대학교",
       "publishedAt": "2026-12-21",
-      "hits": 2897,
+      "hits": 3245,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-news",
-      "order": 5009
-    },
-    {
-      "id": "auto-yu-news-233041113",
-      "type": "news",
-      "badge": "영대소식",
-      "icon": "📢",
-      "title": "2026학년도 2학기 K-MOOC 2차이수연계코드 마감일 (이수연계코드 : YU202602A) 24일 오전10시까지",
-      "summary": "",
-      "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=233041113",
-      "source": "영남대학교",
-      "publishedAt": "2026-12-21",
-      "hits": 2404,
-      "enabled": true,
-      "auto": true,
-      "sourceId": "yu-news",
-      "order": 5010
-    },
-    {
-      "id": "auto-yu-news-233041107",
-      "type": "news",
-      "badge": "영대소식",
-      "icon": "📢",
-      "title": "잠시 피했을 뿐인데, 불안이 자꾸만 커지고 있나요?💭",
-      "summary": "",
-      "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=233041107",
-      "source": "영남대학교",
-      "publishedAt": "2026-12-21",
-      "hits": 2391,
-      "enabled": true,
-      "auto": true,
-      "sourceId": "yu-news",
-      "order": 5011
-    },
-    {
-      "id": "auto-yu-news-233041105",
-      "type": "news",
-      "badge": "영대소식",
-      "icon": "📢",
-      "title": "[앵커-인재양성] 2026년 캡스톤디자인 경진대회 모집 안내 🏆",
-      "summary": "",
-      "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=233041105",
-      "source": "영남대학교",
-      "publishedAt": "2026-12-21",
-      "hits": 2879,
-      "enabled": true,
-      "auto": true,
-      "sourceId": "yu-news",
-      "order": 5012
-    },
-    {
-      "id": "auto-yu-news-233041097",
-      "type": "news",
-      "badge": "영대소식",
-      "icon": "📢",
-      "title": "[법학전문대학원] 2026학년도 동계방학 근로장학생 모집",
-      "summary": "",
-      "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=233041097",
-      "source": "영남대학교",
-      "publishedAt": "2026-12-21",
-      "hits": 2942,
-      "enabled": true,
-      "auto": true,
-      "sourceId": "yu-news",
-      "order": 5013
-    },
-    {
-      "id": "auto-yu-news-233041089",
-      "type": "news",
-      "badge": "영대소식",
-      "icon": "📢",
-      "title": "[인문사회디지털융합전공] 융합전공 및 마이크로 전공 신청 안내(절대평가 학점교류 가능!)",
-      "summary": "",
-      "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=233041089",
-      "source": "영남대학교",
-      "publishedAt": "2026-12-21",
-      "hits": 2687,
-      "enabled": true,
-      "auto": true,
-      "sourceId": "yu-news",
-      "order": 5014
-    },
-    {
-      "id": "auto-yu-news-233041085",
-      "type": "news",
-      "badge": "영대소식",
-      "icon": "📢",
-      "title": "[건강관리센터] 치과 진료 안내(방학중) ✨전화예약✨",
-      "summary": "",
-      "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=233041085",
-      "source": "영남대학교",
-      "publishedAt": "2026-12-21",
-      "hits": 2100,
-      "enabled": true,
-      "auto": true,
-      "sourceId": "yu-news",
-      "order": 5015
-    },
-    {
-      "id": "auto-yu-news-233041081",
-      "type": "news",
-      "badge": "영대소식",
-      "icon": "📢",
-      "title": "2026학년도 2학기 K-MOOC 2차이수연계코드 마감일 (이수연계코드 : YU202602A) 24일 오전10시까지",
-      "summary": "",
-      "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=233041081",
-      "source": "영남대학교",
-      "publishedAt": "2026-12-21",
-      "hits": 2110,
-      "enabled": true,
-      "auto": true,
-      "sourceId": "yu-news",
-      "order": 5016
+      "order": 5018
     }
   ]
 }
