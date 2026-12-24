@@ -1,24 +1,24 @@
 {
-  "collectedAt": "2026-12-24T08:51:36.616Z",
+  "collectedAt": "2026-12-24T16:29:58.432Z",
   "sources": [
     {
       "id": "yu-news",
       "label": "영대소식",
-      "checkedAt": "2026-12-24T08:51:36.616Z",
-      "collectedAt": "2026-12-24T08:51:36.616Z",
+      "checkedAt": "2026-12-24T16:29:58.432Z",
+      "collectedAt": "2026-12-24T16:29:58.432Z",
       "state": "ok"
     },
     {
       "id": "yu-career",
       "label": "어울림",
-      "checkedAt": "2026-12-24T08:51:36.616Z",
-      "collectedAt": "2026-12-24T08:51:36.616Z",
+      "checkedAt": "2026-12-24T16:29:58.432Z",
+      "collectedAt": "2026-12-24T16:29:58.432Z",
       "state": "ok"
     },
     {
       "id": "yu-yutopia",
       "label": "유토피아",
-      "checkedAt": "2026-12-24T08:51:36.616Z",
+      "checkedAt": "2026-12-24T16:29:58.432Z",
       "collectedAt": null,
       "state": "stale"
     }
@@ -36,6 +36,17 @@
       "order": 5000
     },
     {
+      "id": "auto-yu-career-176db52653068c3f",
+      "type": "career",
+      "badge": "어울림",
+      "source": "영남대학교 어울림",
+      "url": "https://join.yu.ac.kr/front_new/index.php?g_page=job&m_page=job02&act=job.comp.view&idx=64155&page=1&type_business=&job_series=&first_date=&last_date=&i_major=&h_list=y&skey=&sword=&view_key=jop_cycc",
+      "title": "행정원(연구계약직)",
+      "publishedAt": "2027-01-03",
+      "sourceId": "yu-career",
+      "order": 5001
+    },
+    {
       "id": "auto-yu-career-042572779a5ce62e",
       "type": "career",
       "badge": "어울림",
@@ -44,7 +55,7 @@
       "title": "(미국)경상북도 청년 해외인턴",
       "publishedAt": "2026-12-31",
       "sourceId": "yu-career",
-      "order": 5001
+      "order": 5002
     },
     {
       "id": "auto-yu-career-9727b00e6cd0dc2f",
@@ -55,7 +66,7 @@
       "title": "아진산업(주)",
       "publishedAt": "2026-12-29",
       "sourceId": "yu-career",
-      "order": 5002
+      "order": 5003
     },
     {
       "id": "auto-yu-career-3a0e906ecd85c63e",
@@ -66,7 +77,7 @@
       "title": "MLCC 사업부 사무기술직 (생산…",
       "publishedAt": "2026-12-29",
       "sourceId": "yu-career",
-      "order": 5003
+      "order": 5004
     },
     {
       "id": "auto-yu-career-4a5d005c8bc9ce08",
@@ -77,7 +88,7 @@
       "title": "평화홀딩스",
       "publishedAt": "2026-12-27",
       "sourceId": "yu-career",
-      "order": 5004
+      "order": 5005
     },
     {
       "id": "auto-yu-career-0d06d8b2fa411c6a",
@@ -88,7 +99,7 @@
       "title": "공사관리담당,클린룸설계담당,공사…",
       "publishedAt": "2026-12-27",
       "sourceId": "yu-career",
-      "order": 5005
+      "order": 5006
     },
     {
       "id": "auto-yu-news-233084005",
@@ -100,11 +111,11 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=233084005",
       "source": "영남대학교",
       "publishedAt": "2026-12-24",
-      "hits": 176,
+      "hits": 640,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-news",
-      "order": 5006
+      "order": 5007
     },
     {
       "id": "auto-yu-news-233084003",
@@ -116,11 +127,11 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=233084003",
       "source": "영남대학교",
       "publishedAt": "2026-12-24",
-      "hits": 270,
+      "hits": 781,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-news",
-      "order": 5007
+      "order": 5008
     },
     {
       "id": "auto-yu-news-233084002",
@@ -132,11 +143,11 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=233084002",
       "source": "영남대학교",
       "publishedAt": "2026-12-24",
-      "hits": 189,
+      "hits": 666,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-news",
-      "order": 5008
+      "order": 5009
     },
     {
       "id": "auto-yu-news-233083989",
@@ -148,11 +159,11 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=233083989",
       "source": "영남대학교",
       "publishedAt": "2026-12-24",
-      "hits": 429,
+      "hits": 819,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-news",
-      "order": 5009
+      "order": 5010
     },
     {
       "id": "auto-yu-news-233083975",
@@ -164,11 +175,11 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=233083975",
       "source": "영남대학교",
       "publishedAt": "2026-12-24",
-      "hits": 521,
+      "hits": 773,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-news",
-      "order": 5010
+      "order": 5011
     },
     {
       "id": "auto-yu-news-233083973",
@@ -180,11 +191,11 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=233083973",
       "source": "영남대학교",
       "publishedAt": "2026-12-24",
-      "hits": 476,
+      "hits": 713,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-news",
-      "order": 5011
+      "order": 5012
     },
     {
       "id": "auto-yu-news-233083971",
@@ -196,21 +207,10 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=233083971",
       "source": "영남대학교",
       "publishedAt": "2026-12-24",
-      "hits": 494,
+      "hits": 597,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-news",
-      "order": 5012
-    },
-    {
-      "id": "auto-yu-career-7f239efc4573c88f",
-      "type": "career",
-      "badge": "어울림",
-      "source": "영남대학교 어울림",
-      "url": "https://join.yu.ac.kr/front_new/index.php?g_page=job&m_page=job02&act=job.comp.view&idx=64121&page=1&type_business=&job_series=&first_date=&last_date=&i_major=&h_list=y&skey=&sword=&view_key=jop_cycc",
-      "title": "경영기획 등",
-      "publishedAt": "2026-12-24",
-      "sourceId": "yu-career",
       "order": 5013
     },
     {
@@ -223,7 +223,7 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=233069711",
       "source": "영남대학교",
       "publishedAt": "2026-12-23",
-      "hits": 1111,
+      "hits": 1351,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-news",
@@ -239,7 +239,7 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=233069644",
       "source": "영남대학교",
       "publishedAt": "2026-12-23",
-      "hits": 1603,
+      "hits": 2215,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-news",
@@ -255,7 +255,7 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=233069636",
       "source": "영남대학교",
       "publishedAt": "2026-12-23",
-      "hits": 1731,
+      "hits": 2416,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-news",
@@ -271,7 +271,7 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=233069628",
       "source": "영남대학교",
       "publishedAt": "2026-12-23",
-      "hits": 1247,
+      "hits": 2102,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-news",
@@ -287,7 +287,7 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=233041116",
       "source": "영남대학교",
       "publishedAt": "2026-12-21",
-      "hits": 3245,
+      "hits": 4085,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-news",
