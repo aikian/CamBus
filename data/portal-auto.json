@@ -1,24 +1,24 @@
 {
-  "collectedAt": "2026-12-25T01:51:28.734Z",
+  "collectedAt": "2026-12-25T09:00:02.535Z",
   "sources": [
     {
       "id": "yu-news",
       "label": "영대소식",
-      "checkedAt": "2026-12-25T01:51:28.734Z",
+      "checkedAt": "2026-12-25T09:00:02.535Z",
       "collectedAt": "2026-12-25T01:51:28.734Z",
-      "state": "ok"
+      "state": "stale"
     },
     {
       "id": "yu-career",
       "label": "어울림",
-      "checkedAt": "2026-12-25T01:51:28.734Z",
-      "collectedAt": "2026-12-25T01:51:28.734Z",
+      "checkedAt": "2026-12-25T09:00:02.535Z",
+      "collectedAt": "2026-12-25T09:00:02.535Z",
       "state": "ok"
     },
     {
       "id": "yu-yutopia",
       "label": "유토피아",
-      "checkedAt": "2026-12-25T01:51:28.734Z",
+      "checkedAt": "2026-12-25T09:00:02.535Z",
       "collectedAt": null,
       "state": "stale"
     }
