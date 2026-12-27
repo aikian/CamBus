@@ -1,24 +1,24 @@
 {
-  "collectedAt": "2026-12-27T09:28:19.470Z",
+  "collectedAt": "2026-12-27T16:38:52.204Z",
   "sources": [
     {
       "id": "yu-news",
       "label": "영대소식",
-      "checkedAt": "2026-12-27T09:28:19.470Z",
-      "collectedAt": "2026-12-27T09:28:19.470Z",
+      "checkedAt": "2026-12-27T16:38:52.204Z",
+      "collectedAt": "2026-12-27T16:38:52.204Z",
       "state": "ok"
     },
     {
       "id": "yu-career",
       "label": "어울림",
-      "checkedAt": "2026-12-27T09:28:19.470Z",
-      "collectedAt": "2026-12-27T09:28:19.470Z",
+      "checkedAt": "2026-12-27T16:38:52.204Z",
+      "collectedAt": "2026-12-27T16:38:52.204Z",
       "state": "ok"
     },
     {
       "id": "yu-yutopia",
       "label": "유토피아",
-      "checkedAt": "2026-12-27T09:28:19.470Z",
+      "checkedAt": "2026-12-27T16:38:52.204Z",
       "collectedAt": null,
       "state": "stale"
     }
@@ -80,28 +80,6 @@
       "order": 5004
     },
     {
-      "id": "auto-yu-career-4a5d005c8bc9ce08",
-      "type": "career",
-      "badge": "어울림",
-      "source": "영남대학교 어울림",
-      "url": "https://join.yu.ac.kr/front_new/index.php?g_page=job&m_page=job02&act=job.comp.view&idx=64153&page=1&type_business=&job_series=&first_date=&last_date=&i_major=&h_list=y&skey=&sword=&view_key=jop_cycc",
-      "title": "평화홀딩스",
-      "publishedAt": "2026-12-27",
-      "sourceId": "yu-career",
-      "order": 5005
-    },
-    {
-      "id": "auto-yu-career-0d06d8b2fa411c6a",
-      "type": "career",
-      "badge": "어울림",
-      "source": "영남대학교 어울림",
-      "url": "https://join.yu.ac.kr/front_new/index.php?g_page=job&m_page=job02&act=job.comp.view&idx=64120&page=1&type_business=&job_series=&first_date=&last_date=&i_major=&h_list=y&skey=&sword=&view_key=jop_cycc",
-      "title": "공사관리담당,클린룸설계담당,공사…",
-      "publishedAt": "2026-12-27",
-      "sourceId": "yu-career",
-      "order": 5006
-    },
-    {
       "id": "auto-yu-news-233084005",
       "type": "news",
       "badge": "영대소식",
@@ -111,11 +89,11 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=233084005",
       "source": "영남대학교",
       "publishedAt": "2026-12-24",
-      "hits": 3510,
+      "hits": 3816,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-news",
-      "order": 5007
+      "order": 5005
     },
     {
       "id": "auto-yu-news-233084003",
@@ -127,11 +105,11 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=233084003",
       "source": "영남대학교",
       "publishedAt": "2026-12-24",
-      "hits": 3929,
+      "hits": 4278,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-news",
-      "order": 5008
+      "order": 5006
     },
     {
       "id": "auto-yu-news-233084002",
@@ -143,11 +121,11 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=233084002",
       "source": "영남대학교",
       "publishedAt": "2026-12-24",
-      "hits": 3514,
+      "hits": 3820,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-news",
-      "order": 5009
+      "order": 5007
     },
     {
       "id": "auto-yu-news-233083989",
@@ -159,11 +137,11 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=233083989",
       "source": "영남대학교",
       "publishedAt": "2026-12-24",
-      "hits": 3955,
+      "hits": 4267,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-news",
-      "order": 5010
+      "order": 5008
     },
     {
       "id": "auto-yu-news-233083975",
@@ -175,11 +153,11 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=233083975",
       "source": "영남대학교",
       "publishedAt": "2026-12-24",
-      "hits": 3546,
+      "hits": 3863,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-news",
-      "order": 5011
+      "order": 5009
     },
     {
       "id": "auto-yu-news-233083973",
@@ -191,11 +169,11 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=233083973",
       "source": "영남대학교",
       "publishedAt": "2026-12-24",
-      "hits": 3571,
+      "hits": 3974,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-news",
-      "order": 5012
+      "order": 5010
     },
     {
       "id": "auto-yu-news-233083971",
@@ -207,11 +185,11 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=233083971",
       "source": "영남대학교",
       "publishedAt": "2026-12-24",
-      "hits": 3532,
+      "hits": 3898,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-news",
-      "order": 5013
+      "order": 5011
     },
     {
       "id": "auto-yu-news-233069711",
@@ -223,11 +201,11 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=233069711",
       "source": "영남대학교",
       "publishedAt": "2026-12-23",
-      "hits": 4757,
+      "hits": 5048,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-news",
-      "order": 5014
+      "order": 5012
     },
     {
       "id": "auto-yu-news-233069644",
@@ -239,11 +217,11 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=233069644",
       "source": "영남대학교",
       "publishedAt": "2026-12-23",
-      "hits": 5918,
+      "hits": 6333,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-news",
-      "order": 5015
+      "order": 5013
     },
     {
       "id": "auto-yu-news-233069636",
@@ -255,11 +233,11 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=233069636",
       "source": "영남대학교",
       "publishedAt": "2026-12-23",
-      "hits": 6604,
+      "hits": 7317,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-news",
-      "order": 5016
+      "order": 5014
     },
     {
       "id": "auto-yu-news-233069628",
@@ -271,11 +249,11 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=233069628",
       "source": "영남대학교",
       "publishedAt": "2026-12-23",
-      "hits": 6509,
+      "hits": 6994,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-news",
-      "order": 5017
+      "order": 5015
     },
     {
       "id": "auto-yu-news-233041116",
@@ -287,11 +265,11 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=233041116",
       "source": "영남대학교",
       "publishedAt": "2026-12-21",
-      "hits": 7658,
+      "hits": 8018,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-news",
-      "order": 5018
+      "order": 5016
     }
   ]
 }
