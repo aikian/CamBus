@@ -1,24 +1,24 @@
 {
-  "collectedAt": "2026-12-28T01:05:25.372Z",
+  "collectedAt": "2026-12-28T08:06:48.671Z",
   "sources": [
     {
       "id": "yu-news",
       "label": "영대소식",
-      "checkedAt": "2026-12-28T01:05:25.372Z",
-      "collectedAt": "2026-12-28T01:05:25.372Z",
+      "checkedAt": "2026-12-28T08:06:48.671Z",
+      "collectedAt": "2026-12-28T08:06:48.671Z",
       "state": "ok"
     },
     {
       "id": "yu-career",
       "label": "어울림",
-      "checkedAt": "2026-12-28T01:05:25.372Z",
-      "collectedAt": "2026-12-28T01:05:25.372Z",
+      "checkedAt": "2026-12-28T08:06:48.671Z",
+      "collectedAt": "2026-12-28T08:06:48.671Z",
       "state": "ok"
     },
     {
       "id": "yu-yutopia",
       "label": "유토피아",
-      "checkedAt": "2026-12-28T01:05:25.372Z",
+      "checkedAt": "2026-12-28T08:06:48.671Z",
       "collectedAt": null,
       "state": "stale"
     }
@@ -80,6 +80,54 @@
       "order": 5004
     },
     {
+      "id": "auto-yu-news-233141083",
+      "type": "news",
+      "badge": "영대소식",
+      "icon": "📢",
+      "title": "[학생상담센터] (비대면 ZOOM 또는 대면 참여) 26-2 동계방학 집단상담",
+      "summary": "",
+      "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=233141083",
+      "source": "영남대학교",
+      "publishedAt": "2026-12-28",
+      "hits": 197,
+      "enabled": true,
+      "auto": true,
+      "sourceId": "yu-news",
+      "order": 5005
+    },
+    {
+      "id": "auto-yu-news-233141055",
+      "type": "news",
+      "badge": "영대소식",
+      "icon": "📢",
+      "title": "[1/2(토) 마감] ⚗️페녹스코리아(주) 2026-겨울학기 및 2027-1학기 국내 표준현장실습학기제 참여학생 모집",
+      "summary": "",
+      "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=233141055",
+      "source": "영남대학교",
+      "publishedAt": "2026-12-28",
+      "hits": 497,
+      "enabled": true,
+      "auto": true,
+      "sourceId": "yu-news",
+      "order": 5006
+    },
+    {
+      "id": "auto-yu-news-233141052",
+      "type": "news",
+      "badge": "영대소식",
+      "icon": "📢",
+      "title": "[재게시][앵커-인재양성] 2026년 캡스톤디자인 경진대회 모집 안내 🏆",
+      "summary": "",
+      "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=233141052",
+      "source": "영남대학교",
+      "publishedAt": "2026-12-28",
+      "hits": 494,
+      "enabled": true,
+      "auto": true,
+      "sourceId": "yu-news",
+      "order": 5007
+    },
+    {
       "id": "auto-yu-news-233141024",
       "type": "news",
       "badge": "영대소식",
@@ -89,11 +137,11 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=233141024",
       "source": "영남대학교",
       "publishedAt": "2026-12-28",
-      "hits": 69,
+      "hits": 647,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-news",
-      "order": 5005
+      "order": 5008
     },
     {
       "id": "auto-yu-news-233084005",
@@ -105,11 +153,11 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=233084005",
       "source": "영남대학교",
       "publishedAt": "2026-12-24",
-      "hits": 4054,
+      "hits": 4239,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-news",
-      "order": 5006
+      "order": 5009
     },
     {
       "id": "auto-yu-news-233084003",
@@ -121,11 +169,11 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=233084003",
       "source": "영남대학교",
       "publishedAt": "2026-12-24",
-      "hits": 4505,
+      "hits": 4723,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-news",
-      "order": 5007
+      "order": 5010
     },
     {
       "id": "auto-yu-news-233084002",
@@ -137,11 +185,11 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=233084002",
       "source": "영남대학교",
       "publishedAt": "2026-12-24",
-      "hits": 4033,
+      "hits": 4200,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-news",
-      "order": 5008
+      "order": 5011
     },
     {
       "id": "auto-yu-news-233083989",
@@ -153,11 +201,11 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=233083989",
       "source": "영남대학교",
       "publishedAt": "2026-12-24",
-      "hits": 4570,
+      "hits": 4757,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-news",
-      "order": 5009
+      "order": 5012
     },
     {
       "id": "auto-yu-news-233083975",
@@ -169,11 +217,11 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=233083975",
       "source": "영남대학교",
       "publishedAt": "2026-12-24",
-      "hits": 4065,
+      "hits": 4224,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-news",
-      "order": 5010
+      "order": 5013
     },
     {
       "id": "auto-yu-news-233083973",
@@ -185,11 +233,11 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=233083973",
       "source": "영남대학교",
       "publishedAt": "2026-12-24",
-      "hits": 4193,
+      "hits": 4341,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-news",
-      "order": 5011
+      "order": 5014
     },
     {
       "id": "auto-yu-news-233083971",
@@ -201,11 +249,11 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=233083971",
       "source": "영남대학교",
       "publishedAt": "2026-12-24",
-      "hits": 4170,
+      "hits": 4298,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-news",
-      "order": 5012
+      "order": 5015
     },
     {
       "id": "auto-yu-news-233069711",
@@ -217,55 +265,7 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=233069711",
       "source": "영남대학교",
       "publishedAt": "2026-12-23",
-      "hits": 5267,
-      "enabled": true,
-      "auto": true,
-      "sourceId": "yu-news",
-      "order": 5013
-    },
-    {
-      "id": "auto-yu-news-233069644",
-      "type": "news",
-      "badge": "영대소식",
-      "icon": "📢",
-      "title": "[교육혁신센터] 2026학년도 학생 주도형 비교과프로그램 공모전 수상 결과 안내",
-      "summary": "",
-      "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=233069644",
-      "source": "영남대학교",
-      "publishedAt": "2026-12-23",
-      "hits": 6547,
-      "enabled": true,
-      "auto": true,
-      "sourceId": "yu-news",
-      "order": 5014
-    },
-    {
-      "id": "auto-yu-news-233069636",
-      "type": "news",
-      "badge": "영대소식",
-      "icon": "📢",
-      "title": "[~1.3까지/채용연계] 2027 반도체 윈터 아카데미 참여자 모집",
-      "summary": "",
-      "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=233069636",
-      "source": "영남대학교",
-      "publishedAt": "2026-12-23",
-      "hits": 7635,
-      "enabled": true,
-      "auto": true,
-      "sourceId": "yu-news",
-      "order": 5015
-    },
-    {
-      "id": "auto-yu-news-233069628",
-      "type": "news",
-      "badge": "영대소식",
-      "icon": "📢",
-      "title": "[건강관리센터] 치과 휴진 안내 12/23(수)",
-      "summary": "",
-      "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=233069628",
-      "source": "영남대학교",
-      "publishedAt": "2026-12-23",
-      "hits": 7334,
+      "hits": 5456,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-news",
