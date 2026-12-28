@@ -1,24 +1,24 @@
 {
-  "collectedAt": "2026-12-27T21:02:23.385Z",
+  "collectedAt": "2026-12-28T01:05:25.372Z",
   "sources": [
     {
       "id": "yu-news",
       "label": "영대소식",
-      "checkedAt": "2026-12-27T21:02:23.385Z",
-      "collectedAt": "2026-12-27T21:02:23.385Z",
+      "checkedAt": "2026-12-28T01:05:25.372Z",
+      "collectedAt": "2026-12-28T01:05:25.372Z",
       "state": "ok"
     },
     {
       "id": "yu-career",
       "label": "어울림",
-      "checkedAt": "2026-12-27T21:02:23.385Z",
-      "collectedAt": "2026-12-27T21:02:23.385Z",
+      "checkedAt": "2026-12-28T01:05:25.372Z",
+      "collectedAt": "2026-12-28T01:05:25.372Z",
       "state": "ok"
     },
     {
       "id": "yu-yutopia",
       "label": "유토피아",
-      "checkedAt": "2026-12-27T21:02:23.385Z",
+      "checkedAt": "2026-12-28T01:05:25.372Z",
       "collectedAt": null,
       "state": "stale"
     }
@@ -80,6 +80,22 @@
       "order": 5004
     },
     {
+      "id": "auto-yu-news-233141024",
+      "type": "news",
+      "badge": "영대소식",
+      "icon": "📢",
+      "title": "[재게시-일부변경] 교내 정전 일정 안내 및 협조 요청",
+      "summary": "",
+      "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=233141024",
+      "source": "영남대학교",
+      "publishedAt": "2026-12-28",
+      "hits": 69,
+      "enabled": true,
+      "auto": true,
+      "sourceId": "yu-news",
+      "order": 5005
+    },
+    {
       "id": "auto-yu-news-233084005",
       "type": "news",
       "badge": "영대소식",
@@ -89,11 +105,11 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=233084005",
       "source": "영남대학교",
       "publishedAt": "2026-12-24",
-      "hits": 3941,
+      "hits": 4054,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-news",
-      "order": 5005
+      "order": 5006
     },
     {
       "id": "auto-yu-news-233084003",
@@ -105,11 +121,11 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=233084003",
       "source": "영남대학교",
       "publishedAt": "2026-12-24",
-      "hits": 4397,
+      "hits": 4505,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-news",
-      "order": 5006
+      "order": 5007
     },
     {
       "id": "auto-yu-news-233084002",
@@ -121,11 +137,11 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=233084002",
       "source": "영남대학교",
       "publishedAt": "2026-12-24",
-      "hits": 3931,
+      "hits": 4033,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-news",
-      "order": 5007
+      "order": 5008
     },
     {
       "id": "auto-yu-news-233083989",
@@ -137,11 +153,11 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=233083989",
       "source": "영남대학교",
       "publishedAt": "2026-12-24",
-      "hits": 4414,
+      "hits": 4570,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-news",
-      "order": 5008
+      "order": 5009
     },
     {
       "id": "auto-yu-news-233083975",
@@ -153,11 +169,11 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=233083975",
       "source": "영남대학교",
       "publishedAt": "2026-12-24",
-      "hits": 3966,
+      "hits": 4065,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-news",
-      "order": 5009
+      "order": 5010
     },
     {
       "id": "auto-yu-news-233083973",
@@ -169,11 +185,11 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=233083973",
       "source": "영남대학교",
       "publishedAt": "2026-12-24",
-      "hits": 4096,
+      "hits": 4193,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-news",
-      "order": 5010
+      "order": 5011
     },
     {
       "id": "auto-yu-news-233083971",
@@ -185,11 +201,11 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=233083971",
       "source": "영남대학교",
       "publishedAt": "2026-12-24",
-      "hits": 4055,
+      "hits": 4170,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-news",
-      "order": 5011
+      "order": 5012
     },
     {
       "id": "auto-yu-news-233069711",
@@ -201,11 +217,11 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=233069711",
       "source": "영남대학교",
       "publishedAt": "2026-12-23",
-      "hits": 5178,
+      "hits": 5267,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-news",
-      "order": 5012
+      "order": 5013
     },
     {
       "id": "auto-yu-news-233069644",
@@ -217,11 +233,11 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=233069644",
       "source": "영남대학교",
       "publishedAt": "2026-12-23",
-      "hits": 6443,
+      "hits": 6547,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-news",
-      "order": 5013
+      "order": 5014
     },
     {
       "id": "auto-yu-news-233069636",
@@ -233,11 +249,11 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=233069636",
       "source": "영남대학교",
       "publishedAt": "2026-12-23",
-      "hits": 7497,
+      "hits": 7635,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-news",
-      "order": 5014
+      "order": 5015
     },
     {
       "id": "auto-yu-news-233069628",
@@ -249,23 +265,7 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=233069628",
       "source": "영남대학교",
       "publishedAt": "2026-12-23",
-      "hits": 7190,
-      "enabled": true,
-      "auto": true,
-      "sourceId": "yu-news",
-      "order": 5015
-    },
-    {
-      "id": "auto-yu-news-233041116",
-      "type": "news",
-      "badge": "영대소식",
-      "icon": "📢",
-      "title": "[AI앵커대학사업단 경북AI융합원] 2026 현장 문제 해결형 AI 인재 양성 인턴십 모집 공고",
-      "summary": "",
-      "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=233041116",
-      "source": "영남대학교",
-      "publishedAt": "2026-12-21",
-      "hits": 8161,
+      "hits": 7334,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-news",
