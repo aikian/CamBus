@@ -1,24 +1,24 @@
 {
-  "collectedAt": "2026-12-29T23:38:23.811Z",
+  "collectedAt": "2026-12-30T03:44:31.489Z",
   "sources": [
     {
       "id": "yu-news",
       "label": "영대소식",
-      "checkedAt": "2026-12-29T23:38:23.811Z",
-      "collectedAt": "2026-12-29T23:38:23.811Z",
+      "checkedAt": "2026-12-30T03:44:31.489Z",
+      "collectedAt": "2026-12-30T03:44:31.489Z",
       "state": "ok"
     },
     {
       "id": "yu-career",
       "label": "어울림",
-      "checkedAt": "2026-12-29T23:38:23.811Z",
-      "collectedAt": "2026-12-29T23:38:23.811Z",
+      "checkedAt": "2026-12-30T03:44:31.489Z",
+      "collectedAt": "2026-12-30T03:44:31.489Z",
       "state": "ok"
     },
     {
       "id": "yu-yutopia",
       "label": "유토피아",
-      "checkedAt": "2026-12-29T23:38:23.811Z",
+      "checkedAt": "2026-12-30T03:44:31.489Z",
       "collectedAt": null,
       "state": "stale"
     }
@@ -135,6 +135,38 @@
       "order": 5009
     },
     {
+      "id": "auto-yu-news-233169763",
+      "type": "news",
+      "badge": "영대소식",
+      "icon": "📢",
+      "title": "[앵커 - 초광역] 피지컬 AI 직무연수형 인턴십 참가자 모집 (~1/11일 까지)",
+      "summary": "",
+      "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=233169763",
+      "source": "영남대학교",
+      "publishedAt": "2026-12-30",
+      "hits": 125,
+      "enabled": true,
+      "auto": true,
+      "sourceId": "yu-news",
+      "order": 5010
+    },
+    {
+      "id": "auto-yu-news-233169748",
+      "type": "news",
+      "badge": "영대소식",
+      "icon": "📢",
+      "title": "[재게시][앵커-인재양성] 🏆2026년 혁신주도형 캡스톤디자인 경진대회 모집 안내 🏆",
+      "summary": "",
+      "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=233169748",
+      "source": "영남대학교",
+      "publishedAt": "2026-12-30",
+      "hits": 191,
+      "enabled": true,
+      "auto": true,
+      "sourceId": "yu-news",
+      "order": 5011
+    },
+    {
       "id": "auto-yu-career-3a0e906ecd85c63e",
       "type": "career",
       "badge": "어울림",
@@ -143,7 +175,7 @@
       "title": "MLCC 사업부 사무기술직 (생산…",
       "publishedAt": "2026-12-30",
       "sourceId": "yu-career",
-      "order": 5010
+      "order": 5012
     },
     {
       "id": "auto-yu-news-233155433",
@@ -155,11 +187,11 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=233155433",
       "source": "영남대학교",
       "publishedAt": "2026-12-29",
-      "hits": 918,
+      "hits": 1190,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-news",
-      "order": 5011
+      "order": 5013
     },
     {
       "id": "auto-yu-news-233155421",
@@ -171,11 +203,11 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=233155421",
       "source": "영남대학교",
       "publishedAt": "2026-12-29",
-      "hits": 900,
+      "hits": 1060,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-news",
-      "order": 5012
+      "order": 5014
     },
     {
       "id": "auto-yu-news-233155417",
@@ -187,11 +219,11 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=233155417",
       "source": "영남대학교",
       "publishedAt": "2026-12-29",
-      "hits": 1221,
+      "hits": 1447,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-news",
-      "order": 5013
+      "order": 5015
     },
     {
       "id": "auto-yu-news-233155372",
@@ -203,11 +235,11 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=233155372",
       "source": "영남대학교",
       "publishedAt": "2026-12-29",
-      "hits": 987,
+      "hits": 1124,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-news",
-      "order": 5014
+      "order": 5016
     },
     {
       "id": "auto-yu-news-233141083",
@@ -219,11 +251,11 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=233141083",
       "source": "영남대학교",
       "publishedAt": "2026-12-28",
-      "hits": 1152,
+      "hits": 1231,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-news",
-      "order": 5015
+      "order": 5017
     },
     {
       "id": "auto-yu-news-233141055",
@@ -235,27 +267,11 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=233141055",
       "source": "영남대학교",
       "publishedAt": "2026-12-28",
-      "hits": 1591,
+      "hits": 1681,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-news",
-      "order": 5016
-    },
-    {
-      "id": "auto-yu-news-233141052",
-      "type": "news",
-      "badge": "영대소식",
-      "icon": "📢",
-      "title": "[재게시][앵커-인재양성] 2026년 캡스톤디자인 경진대회 모집 안내 🏆",
-      "summary": "",
-      "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=233141052",
-      "source": "영남대학교",
-      "publishedAt": "2026-12-28",
-      "hits": 1615,
-      "enabled": true,
-      "auto": true,
-      "sourceId": "yu-news",
-      "order": 5017
+      "order": 5018
     },
     {
       "id": "auto-yu-news-233141024",
@@ -267,11 +283,11 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=233141024",
       "source": "영남대학교",
       "publishedAt": "2026-12-28",
-      "hits": 1575,
+      "hits": 1670,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-news",
-      "order": 5018
+      "order": 5019
     },
     {
       "id": "auto-yu-news-233084005",
@@ -283,11 +299,11 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=233084005",
       "source": "영남대학교",
       "publishedAt": "2026-12-24",
-      "hits": 5094,
+      "hits": 5189,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-news",
-      "order": 5019
+      "order": 5020
     },
     {
       "id": "auto-yu-news-233084003",
@@ -299,11 +315,11 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=233084003",
       "source": "영남대학교",
       "publishedAt": "2026-12-24",
-      "hits": 5611,
+      "hits": 5710,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-news",
-      "order": 5020
+      "order": 5021
     },
     {
       "id": "auto-yu-news-233084002",
@@ -315,23 +331,7 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=233084002",
       "source": "영남대학교",
       "publishedAt": "2026-12-24",
-      "hits": 5007,
-      "enabled": true,
-      "auto": true,
-      "sourceId": "yu-news",
-      "order": 5021
-    },
-    {
-      "id": "auto-yu-news-233083989",
-      "type": "news",
-      "badge": "영대소식",
-      "icon": "📢",
-      "title": "[생활관] 2027학년도 생활관생 모집 안내",
-      "summary": "",
-      "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=233083989",
-      "source": "영남대학교",
-      "publishedAt": "2026-12-24",
-      "hits": 5624,
+      "hits": 5087,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-news",
