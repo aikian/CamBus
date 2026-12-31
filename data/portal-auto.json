@@ -1,24 +1,24 @@
 {
-  "collectedAt": "2026-12-31T06:21:09.522Z",
+  "collectedAt": "2026-12-31T14:54:45.972Z",
   "sources": [
     {
       "id": "yu-news",
       "label": "영대소식",
-      "checkedAt": "2026-12-31T06:21:09.522Z",
-      "collectedAt": "2026-12-31T06:21:09.522Z",
+      "checkedAt": "2026-12-31T14:54:45.972Z",
+      "collectedAt": "2026-12-31T14:54:45.972Z",
       "state": "ok"
     },
     {
       "id": "yu-career",
       "label": "어울림",
-      "checkedAt": "2026-12-31T06:21:09.522Z",
-      "collectedAt": "2026-12-31T06:21:09.522Z",
+      "checkedAt": "2026-12-31T14:54:45.972Z",
+      "collectedAt": "2026-12-31T14:54:45.972Z",
       "state": "ok"
     },
     {
       "id": "yu-yutopia",
       "label": "유토피아",
-      "checkedAt": "2026-12-31T06:21:09.522Z",
+      "checkedAt": "2026-12-31T14:54:45.972Z",
       "collectedAt": null,
       "state": "stale"
     }
@@ -36,6 +36,17 @@
       "order": 5000
     },
     {
+      "id": "auto-yu-career-1434ed2a2ccd5f55",
+      "type": "career",
+      "badge": "어울림",
+      "source": "영남대학교 어울림",
+      "url": "https://join.yu.ac.kr/front_new/index.php?g_page=job&m_page=job02&act=job.comp.view&idx=64188&page=1&type_business=&job_series=&first_date=&last_date=&i_major=&h_list=y&skey=&sword=&view_key=jop_cycc",
+      "title": "신입기자",
+      "publishedAt": "2027-01-15",
+      "sourceId": "yu-career",
+      "order": 5001
+    },
+    {
       "id": "auto-yu-career-e19b2cd9a9029ba6",
       "type": "career",
       "badge": "어울림",
@@ -44,7 +55,7 @@
       "title": "공사관리담당,클린룸설계담당,공사…",
       "publishedAt": "2027-01-11",
       "sourceId": "yu-career",
-      "order": 5001
+      "order": 5002
     },
     {
       "id": "auto-yu-career-112c34bfd88c2525",
@@ -55,7 +66,7 @@
       "title": "연구소/부품사업팀/개발구매팀/영업…",
       "publishedAt": "2027-01-10",
       "sourceId": "yu-career",
-      "order": 5002
+      "order": 5003
     },
     {
       "id": "auto-yu-career-00b47ac9b61ba045",
@@ -66,7 +77,7 @@
       "title": "프로젝트 관리/제조혁신 및 공…",
       "publishedAt": "2027-01-10",
       "sourceId": "yu-career",
-      "order": 5003
+      "order": 5004
     },
     {
       "id": "auto-yu-career-a7ea77832cb28bfa",
@@ -77,7 +88,7 @@
       "title": "기획,해외영업,공정관리,상용개발…",
       "publishedAt": "2027-01-10",
       "sourceId": "yu-career",
-      "order": 5004
+      "order": 5005
     },
     {
       "id": "auto-yu-career-b70b86409e743e34",
@@ -88,7 +99,7 @@
       "title": "서보드라이브 파워 H/W 개발",
       "publishedAt": "2027-01-08",
       "sourceId": "yu-career",
-      "order": 5005
+      "order": 5006
     },
     {
       "id": "auto-yu-career-4f493cb83eb5cf67",
@@ -99,7 +110,7 @@
       "title": "인사/노무, 총무, 구매",
       "publishedAt": "2027-01-08",
       "sourceId": "yu-career",
-      "order": 5006
+      "order": 5007
     },
     {
       "id": "auto-yu-career-8bd4f370fd573090",
@@ -110,7 +121,7 @@
       "title": "연구 / 기술 / 행정",
       "publishedAt": "2027-01-07",
       "sourceId": "yu-career",
-      "order": 5007
+      "order": 5008
     },
     {
       "id": "auto-yu-career-27a870ea9e489570",
@@ -121,7 +132,7 @@
       "title": "연구소 대학생 인턴",
       "publishedAt": "2027-01-07",
       "sourceId": "yu-career",
-      "order": 5008
+      "order": 5009
     },
     {
       "id": "auto-yu-career-e0c48c3e3a02f795",
@@ -132,7 +143,7 @@
       "title": "반도체사업부 회계담당자",
       "publishedAt": "2027-01-06",
       "sourceId": "yu-career",
-      "order": 5009
+      "order": 5010
     },
     {
       "id": "auto-yu-career-bda36b24cbffb158",
@@ -143,18 +154,71 @@
       "title": "전력반도체(영업)",
       "publishedAt": "2027-01-06",
       "sourceId": "yu-career",
-      "order": 5010
+      "order": 5011
     },
     {
-      "id": "auto-yu-career-bff91d97ea3ec4dd",
-      "type": "career",
-      "badge": "어울림",
-      "source": "영남대학교 어울림",
-      "url": "https://join.yu.ac.kr/front_new/index.php?g_page=job&m_page=job02&act=job.comp.view&idx=64167&page=1&type_business=&job_series=&first_date=&last_date=&i_major=&h_list=y&skey=&sword=&view_key=jop_cycc",
-      "title": "화성개발",
-      "publishedAt": "2027-01-06",
-      "sourceId": "yu-career",
-      "order": 5011
+      "id": "auto-yu-news-233184188",
+      "type": "news",
+      "badge": "영대소식",
+      "icon": "📢",
+      "title": "✨ 2027년도 지역인재 7급 수습직원 학교추천자 모집 [~1/6(수) 24시까지]",
+      "summary": "",
+      "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=233184188",
+      "source": "영남대학교",
+      "publishedAt": "2026-12-31",
+      "hits": 201,
+      "enabled": true,
+      "auto": true,
+      "sourceId": "yu-news",
+      "order": 5012
+    },
+    {
+      "id": "auto-yu-news-233184182",
+      "type": "news",
+      "badge": "영대소식",
+      "icon": "📢",
+      "title": "[앵커-초광역] 2027 산학연계 브릿지 메가 솔버톤 경진대회 참가자 모집 (~1/4일 자정까지)",
+      "summary": "",
+      "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=233184182",
+      "source": "영남대학교",
+      "publishedAt": "2026-12-31",
+      "hits": 314,
+      "enabled": true,
+      "auto": true,
+      "sourceId": "yu-news",
+      "order": 5013
+    },
+    {
+      "id": "auto-yu-news-233184179",
+      "type": "news",
+      "badge": "영대소식",
+      "icon": "📢",
+      "title": "[글로벌공생HUSS] (인터넷 강의)타대학 학점교류 신청 안내(성적 절대평가 🤩🤩 )",
+      "summary": "",
+      "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=233184179",
+      "source": "영남대학교",
+      "publishedAt": "2026-12-31",
+      "hits": 240,
+      "enabled": true,
+      "auto": true,
+      "sourceId": "yu-news",
+      "order": 5014
+    },
+    {
+      "id": "auto-yu-news-233184171",
+      "type": "news",
+      "badge": "영대소식",
+      "icon": "📢",
+      "title": "[앵커-특성화] 2026 글로벌개발협력 커리어 캠프 참여자 모집 공고",
+      "summary": "",
+      "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=233184171",
+      "source": "영남대학교",
+      "publishedAt": "2026-12-31",
+      "hits": 452,
+      "enabled": true,
+      "auto": true,
+      "sourceId": "yu-news",
+      "order": 5015
     },
     {
       "id": "auto-yu-news-233184163",
@@ -166,11 +230,11 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=233184163",
       "source": "영남대학교",
       "publishedAt": "2026-12-31",
-      "hits": 102,
+      "hits": 586,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-news",
-      "order": 5012
+      "order": 5016
     },
     {
       "id": "auto-yu-news-233184154",
@@ -182,11 +246,11 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=233184154",
       "source": "영남대학교",
       "publishedAt": "2026-12-31",
-      "hits": 178,
+      "hits": 589,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-news",
-      "order": 5013
+      "order": 5017
     },
     {
       "id": "auto-yu-news-233184131",
@@ -198,11 +262,11 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=233184131",
       "source": "영남대학교",
       "publishedAt": "2026-12-31",
-      "hits": 483,
+      "hits": 804,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-news",
-      "order": 5014
+      "order": 5018
     },
     {
       "id": "auto-yu-news-233184115",
@@ -214,11 +278,11 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=233184115",
       "source": "영남대학교",
       "publishedAt": "2026-12-31",
-      "hits": 472,
+      "hits": 754,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-news",
-      "order": 5015
+      "order": 5019
     },
     {
       "id": "auto-yu-news-233184103",
@@ -230,11 +294,11 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=233184103",
       "source": "영남대학교",
       "publishedAt": "2026-12-31",
-      "hits": 605,
+      "hits": 885,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-news",
-      "order": 5016
+      "order": 5020
     },
     {
       "id": "auto-yu-news-233169763",
@@ -246,11 +310,11 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=233169763",
       "source": "영남대학교",
       "publishedAt": "2026-12-30",
-      "hits": 1752,
+      "hits": 2101,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-news",
-      "order": 5017
+      "order": 5021
     },
     {
       "id": "auto-yu-news-233169748",
@@ -262,11 +326,11 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=233169748",
       "source": "영남대학교",
       "publishedAt": "2026-12-30",
-      "hits": 1388,
+      "hits": 1704,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-news",
-      "order": 5018
+      "order": 5022
     },
     {
       "id": "auto-yu-news-233155433",
@@ -278,71 +342,7 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=233155433",
       "source": "영남대학교",
       "publishedAt": "2026-12-29",
-      "hits": 1832,
-      "enabled": true,
-      "auto": true,
-      "sourceId": "yu-news",
-      "order": 5019
-    },
-    {
-      "id": "auto-yu-news-233155421",
-      "type": "news",
-      "badge": "영대소식",
-      "icon": "📢",
-      "title": "[재게시][교육개발센터] '2026 AI 명강의 후기 공모전 - AI 활용 교과목을 통한 나의 배움 이야기 -' 안내",
-      "summary": "",
-      "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=233155421",
-      "source": "영남대학교",
-      "publishedAt": "2026-12-29",
-      "hits": 1606,
-      "enabled": true,
-      "auto": true,
-      "sourceId": "yu-news",
-      "order": 5020
-    },
-    {
-      "id": "auto-yu-news-233155417",
-      "type": "news",
-      "badge": "영대소식",
-      "icon": "📢",
-      "title": "★올리브영 1만원권 카드★[설문] 교내 편의시설 만족도 조사를 위한 설문조사 실시",
-      "summary": "",
-      "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=233155417",
-      "source": "영남대학교",
-      "publishedAt": "2026-12-29",
-      "hits": 2203,
-      "enabled": true,
-      "auto": true,
-      "sourceId": "yu-news",
-      "order": 5021
-    },
-    {
-      "id": "auto-yu-news-233155372",
-      "type": "news",
-      "badge": "영대소식",
-      "icon": "📢",
-      "title": "⭐2027 반도체 소부장기업 취업역량강화캠프⭐",
-      "summary": "",
-      "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=233155372",
-      "source": "영남대학교",
-      "publishedAt": "2026-12-29",
-      "hits": 1754,
-      "enabled": true,
-      "auto": true,
-      "sourceId": "yu-news",
-      "order": 5022
-    },
-    {
-      "id": "auto-yu-news-233141083",
-      "type": "news",
-      "badge": "영대소식",
-      "icon": "📢",
-      "title": "[학생상담센터] (비대면 ZOOM 또는 대면 참여) 26-2 동계방학 집단상담",
-      "summary": "",
-      "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=233141083",
-      "source": "영남대학교",
-      "publishedAt": "2026-12-28",
-      "hits": 1677,
+      "hits": 2108,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-news",
