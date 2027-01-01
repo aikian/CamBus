@@ -1,24 +1,24 @@
 {
-  "collectedAt": "2027-01-01T02:10:26.084Z",
+  "collectedAt": "2027-01-01T09:46:24.227Z",
   "sources": [
     {
       "id": "yu-news",
       "label": "영대소식",
-      "checkedAt": "2027-01-01T02:10:26.084Z",
-      "collectedAt": "2026-12-31T21:23:45.485Z",
-      "state": "stale"
+      "checkedAt": "2027-01-01T09:46:24.227Z",
+      "collectedAt": "2027-01-01T09:46:24.227Z",
+      "state": "ok"
     },
     {
       "id": "yu-career",
       "label": "어울림",
-      "checkedAt": "2027-01-01T02:10:26.084Z",
-      "collectedAt": "2027-01-01T02:10:26.084Z",
+      "checkedAt": "2027-01-01T09:46:24.227Z",
+      "collectedAt": "2027-01-01T09:46:24.227Z",
       "state": "ok"
     },
     {
       "id": "yu-yutopia",
       "label": "유토피아",
-      "checkedAt": "2027-01-01T02:10:26.084Z",
+      "checkedAt": "2027-01-01T09:46:24.227Z",
       "collectedAt": null,
       "state": "stale"
     }
@@ -157,6 +157,38 @@
       "order": 5011
     },
     {
+      "id": "auto-yu-news-233198522",
+      "type": "news",
+      "badge": "영대소식",
+      "icon": "📢",
+      "title": "[글로벌공생HUSS]마이크로전공 모집 안내(절대평가+인터넷강의 포함)",
+      "summary": "",
+      "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=233198522",
+      "source": "영남대학교",
+      "publishedAt": "2027-01-01",
+      "hits": 243,
+      "enabled": true,
+      "auto": true,
+      "sourceId": "yu-news",
+      "order": 5012
+    },
+    {
+      "id": "auto-yu-news-233198521",
+      "type": "news",
+      "badge": "영대소식",
+      "icon": "📢",
+      "title": "[글로벌공생HUSS]부·복수전공 모집 안내(절대평가+인터넷강의+해외 프로그램 참가 우대 등)",
+      "summary": "",
+      "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=233198521",
+      "source": "영남대학교",
+      "publishedAt": "2027-01-01",
+      "hits": 259,
+      "enabled": true,
+      "auto": true,
+      "sourceId": "yu-news",
+      "order": 5013
+    },
+    {
       "id": "auto-yu-news-233184188",
       "type": "news",
       "badge": "영대소식",
@@ -166,11 +198,11 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=233184188",
       "source": "영남대학교",
       "publishedAt": "2026-12-31",
-      "hits": 350,
+      "hits": 715,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-news",
-      "order": 5012
+      "order": 5014
     },
     {
       "id": "auto-yu-news-233184182",
@@ -182,11 +214,11 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=233184182",
       "source": "영남대학교",
       "publishedAt": "2026-12-31",
-      "hits": 419,
+      "hits": 749,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-news",
-      "order": 5013
+      "order": 5015
     },
     {
       "id": "auto-yu-news-233184179",
@@ -198,11 +230,11 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=233184179",
       "source": "영남대학교",
       "publishedAt": "2026-12-31",
-      "hits": 312,
+      "hits": 602,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-news",
-      "order": 5014
+      "order": 5016
     },
     {
       "id": "auto-yu-news-233184171",
@@ -214,11 +246,11 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=233184171",
       "source": "영남대학교",
       "publishedAt": "2026-12-31",
-      "hits": 554,
+      "hits": 846,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-news",
-      "order": 5015
+      "order": 5017
     },
     {
       "id": "auto-yu-news-233184163",
@@ -230,11 +262,11 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=233184163",
       "source": "영남대학교",
       "publishedAt": "2026-12-31",
-      "hits": 667,
+      "hits": 1024,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-news",
-      "order": 5016
+      "order": 5018
     },
     {
       "id": "auto-yu-news-233184154",
@@ -246,11 +278,11 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=233184154",
       "source": "영남대학교",
       "publishedAt": "2026-12-31",
-      "hits": 640,
+      "hits": 971,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-news",
-      "order": 5017
+      "order": 5019
     },
     {
       "id": "auto-yu-news-233184131",
@@ -262,11 +294,11 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=233184131",
       "source": "영남대학교",
       "publishedAt": "2026-12-31",
-      "hits": 892,
+      "hits": 1322,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-news",
-      "order": 5018
+      "order": 5020
     },
     {
       "id": "auto-yu-news-233184115",
@@ -278,11 +310,11 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=233184115",
       "source": "영남대학교",
       "publishedAt": "2026-12-31",
-      "hits": 798,
+      "hits": 1239,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-news",
-      "order": 5019
+      "order": 5021
     },
     {
       "id": "auto-yu-news-233184103",
@@ -294,11 +326,11 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=233184103",
       "source": "영남대학교",
       "publishedAt": "2026-12-31",
-      "hits": 925,
+      "hits": 1413,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-news",
-      "order": 5020
+      "order": 5022
     },
     {
       "id": "auto-yu-news-233169763",
@@ -310,39 +342,7 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=233169763",
       "source": "영남대학교",
       "publishedAt": "2026-12-30",
-      "hits": 2290,
-      "enabled": true,
-      "auto": true,
-      "sourceId": "yu-news",
-      "order": 5021
-    },
-    {
-      "id": "auto-yu-news-233169748",
-      "type": "news",
-      "badge": "영대소식",
-      "icon": "📢",
-      "title": "[재게시][앵커-인재양성] 🏆2026년 혁신주도형 캡스톤디자인 경진대회 모집 안내 🏆",
-      "summary": "",
-      "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=233169748",
-      "source": "영남대학교",
-      "publishedAt": "2026-12-30",
-      "hits": 1865,
-      "enabled": true,
-      "auto": true,
-      "sourceId": "yu-news",
-      "order": 5022
-    },
-    {
-      "id": "auto-yu-news-233155433",
-      "type": "news",
-      "badge": "영대소식",
-      "icon": "📢",
-      "title": "[재무팀] 2026년 귀속 근로소득 연말정산 사전 안내",
-      "summary": "",
-      "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=233155433",
-      "source": "영남대학교",
-      "publishedAt": "2026-12-29",
-      "hits": 2295,
+      "hits": 2642,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-news",
