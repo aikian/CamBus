@@ -1,24 +1,24 @@
 {
-  "collectedAt": "2027-01-01T09:46:24.227Z",
+  "collectedAt": "2027-01-01T17:46:39.345Z",
   "sources": [
     {
       "id": "yu-news",
       "label": "영대소식",
-      "checkedAt": "2027-01-01T09:46:24.227Z",
-      "collectedAt": "2027-01-01T09:46:24.227Z",
+      "checkedAt": "2027-01-01T17:46:39.345Z",
+      "collectedAt": "2027-01-01T17:46:39.345Z",
       "state": "ok"
     },
     {
       "id": "yu-career",
       "label": "어울림",
-      "checkedAt": "2027-01-01T09:46:24.227Z",
-      "collectedAt": "2027-01-01T09:46:24.227Z",
+      "checkedAt": "2027-01-01T17:46:39.345Z",
+      "collectedAt": "2027-01-01T17:46:39.345Z",
       "state": "ok"
     },
     {
       "id": "yu-yutopia",
       "label": "유토피아",
-      "checkedAt": "2027-01-01T09:46:24.227Z",
+      "checkedAt": "2027-01-01T17:46:39.345Z",
       "collectedAt": null,
       "state": "stale"
     }
@@ -157,6 +157,22 @@
       "order": 5011
     },
     {
+      "id": "auto-yu-news-233198528",
+      "type": "news",
+      "badge": "영대소식",
+      "icon": "📢",
+      "title": "[글로벌공생HUSS] 「2026 글로벌공생 HUSS 성과공유회」참가자 모집",
+      "summary": "",
+      "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=233198528",
+      "source": "영남대학교",
+      "publishedAt": "2027-01-01",
+      "hits": 190,
+      "enabled": true,
+      "auto": true,
+      "sourceId": "yu-news",
+      "order": 5012
+    },
+    {
       "id": "auto-yu-news-233198522",
       "type": "news",
       "badge": "영대소식",
@@ -166,11 +182,11 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=233198522",
       "source": "영남대학교",
       "publishedAt": "2027-01-01",
-      "hits": 243,
+      "hits": 370,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-news",
-      "order": 5012
+      "order": 5013
     },
     {
       "id": "auto-yu-news-233198521",
@@ -182,11 +198,11 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=233198521",
       "source": "영남대학교",
       "publishedAt": "2027-01-01",
-      "hits": 259,
+      "hits": 379,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-news",
-      "order": 5013
+      "order": 5014
     },
     {
       "id": "auto-yu-news-233184188",
@@ -198,11 +214,11 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=233184188",
       "source": "영남대학교",
       "publishedAt": "2026-12-31",
-      "hits": 715,
+      "hits": 927,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-news",
-      "order": 5014
+      "order": 5015
     },
     {
       "id": "auto-yu-news-233184182",
@@ -214,11 +230,11 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=233184182",
       "source": "영남대학교",
       "publishedAt": "2026-12-31",
-      "hits": 749,
+      "hits": 963,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-news",
-      "order": 5015
+      "order": 5016
     },
     {
       "id": "auto-yu-news-233184179",
@@ -230,11 +246,11 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=233184179",
       "source": "영남대학교",
       "publishedAt": "2026-12-31",
-      "hits": 602,
+      "hits": 796,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-news",
-      "order": 5016
+      "order": 5017
     },
     {
       "id": "auto-yu-news-233184171",
@@ -246,11 +262,11 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=233184171",
       "source": "영남대학교",
       "publishedAt": "2026-12-31",
-      "hits": 846,
+      "hits": 1048,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-news",
-      "order": 5017
+      "order": 5018
     },
     {
       "id": "auto-yu-news-233184163",
@@ -262,11 +278,11 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=233184163",
       "source": "영남대학교",
       "publishedAt": "2026-12-31",
-      "hits": 1024,
+      "hits": 1301,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-news",
-      "order": 5018
+      "order": 5019
     },
     {
       "id": "auto-yu-news-233184154",
@@ -278,11 +294,11 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=233184154",
       "source": "영남대학교",
       "publishedAt": "2026-12-31",
-      "hits": 971,
+      "hits": 1178,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-news",
-      "order": 5019
+      "order": 5020
     },
     {
       "id": "auto-yu-news-233184131",
@@ -294,11 +310,11 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=233184131",
       "source": "영남대학교",
       "publishedAt": "2026-12-31",
-      "hits": 1322,
+      "hits": 1607,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-news",
-      "order": 5020
+      "order": 5021
     },
     {
       "id": "auto-yu-news-233184115",
@@ -310,11 +326,11 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=233184115",
       "source": "영남대학교",
       "publishedAt": "2026-12-31",
-      "hits": 1239,
+      "hits": 1457,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-news",
-      "order": 5021
+      "order": 5022
     },
     {
       "id": "auto-yu-news-233184103",
@@ -326,23 +342,7 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=233184103",
       "source": "영남대학교",
       "publishedAt": "2026-12-31",
-      "hits": 1413,
-      "enabled": true,
-      "auto": true,
-      "sourceId": "yu-news",
-      "order": 5022
-    },
-    {
-      "id": "auto-yu-news-233169763",
-      "type": "news",
-      "badge": "영대소식",
-      "icon": "📢",
-      "title": "[앵커 - 초광역] 피지컬 AI 직무연수형 인턴십 참가자 모집 (~1/11일 까지)",
-      "summary": "",
-      "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=233169763",
-      "source": "영남대학교",
-      "publishedAt": "2026-12-30",
-      "hits": 2642,
+      "hits": 1743,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-news",
