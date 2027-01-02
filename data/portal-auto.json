@@ -1,24 +1,24 @@
 {
-  "collectedAt": "2027-01-02T10:51:25.828Z",
+  "collectedAt": "2027-01-02T17:24:38.788Z",
   "sources": [
     {
       "id": "yu-news",
       "label": "영대소식",
-      "checkedAt": "2027-01-02T10:51:25.828Z",
-      "collectedAt": "2027-01-02T10:51:25.828Z",
+      "checkedAt": "2027-01-02T17:24:38.788Z",
+      "collectedAt": "2027-01-02T17:24:38.788Z",
       "state": "ok"
     },
     {
       "id": "yu-career",
       "label": "어울림",
-      "checkedAt": "2027-01-02T10:51:25.828Z",
-      "collectedAt": "2027-01-02T10:51:25.828Z",
+      "checkedAt": "2027-01-02T17:24:38.788Z",
+      "collectedAt": "2027-01-02T17:24:38.788Z",
       "state": "ok"
     },
     {
       "id": "yu-yutopia",
       "label": "유토피아",
-      "checkedAt": "2027-01-02T10:51:25.828Z",
+      "checkedAt": "2027-01-02T17:24:38.788Z",
       "collectedAt": null,
       "state": "stale"
     }
@@ -157,6 +157,22 @@
       "order": 5011
     },
     {
+      "id": "auto-yu-news-233212865",
+      "type": "news",
+      "badge": "영대소식",
+      "icon": "📢",
+      "title": "[인문사회디지털융합전공] 융합전공 및 마이크로 전공 신청 안내(절대평가 학점교류 가능!)",
+      "summary": "",
+      "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=233212865",
+      "source": "영남대학교",
+      "publishedAt": "2027-01-02",
+      "hits": 158,
+      "enabled": true,
+      "auto": true,
+      "sourceId": "yu-news",
+      "order": 5012
+    },
+    {
       "id": "auto-yu-news-233198528",
       "type": "news",
       "badge": "영대소식",
@@ -166,11 +182,11 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=233198528",
       "source": "영남대학교",
       "publishedAt": "2027-01-01",
-      "hits": 573,
+      "hits": 648,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-news",
-      "order": 5012
+      "order": 5013
     },
     {
       "id": "auto-yu-news-233198522",
@@ -182,11 +198,11 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=233198522",
       "source": "영남대학교",
       "publishedAt": "2027-01-01",
-      "hits": 832,
+      "hits": 934,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-news",
-      "order": 5013
+      "order": 5014
     },
     {
       "id": "auto-yu-news-233198521",
@@ -198,11 +214,11 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=233198521",
       "source": "영남대학교",
       "publishedAt": "2027-01-01",
-      "hits": 765,
+      "hits": 966,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-news",
-      "order": 5014
+      "order": 5015
     },
     {
       "id": "auto-yu-news-233184188",
@@ -214,11 +230,11 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=233184188",
       "source": "영남대학교",
       "publishedAt": "2026-12-31",
-      "hits": 1483,
+      "hits": 1707,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-news",
-      "order": 5015
+      "order": 5016
     },
     {
       "id": "auto-yu-news-233184182",
@@ -230,11 +246,11 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=233184182",
       "source": "영남대학교",
       "publishedAt": "2026-12-31",
-      "hits": 1500,
+      "hits": 1717,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-news",
-      "order": 5016
+      "order": 5017
     },
     {
       "id": "auto-yu-news-233184179",
@@ -246,11 +262,11 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=233184179",
       "source": "영남대학교",
       "publishedAt": "2026-12-31",
-      "hits": 1206,
+      "hits": 1384,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-news",
-      "order": 5017
+      "order": 5018
     },
     {
       "id": "auto-yu-news-233184171",
@@ -262,11 +278,11 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=233184171",
       "source": "영남대학교",
       "publishedAt": "2026-12-31",
-      "hits": 1448,
+      "hits": 1650,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-news",
-      "order": 5018
+      "order": 5019
     },
     {
       "id": "auto-yu-news-233184163",
@@ -278,11 +294,11 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=233184163",
       "source": "영남대학교",
       "publishedAt": "2026-12-31",
-      "hits": 1748,
+      "hits": 1959,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-news",
-      "order": 5019
+      "order": 5020
     },
     {
       "id": "auto-yu-news-233184154",
@@ -294,11 +310,11 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=233184154",
       "source": "영남대학교",
       "publishedAt": "2026-12-31",
-      "hits": 1564,
+      "hits": 1744,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-news",
-      "order": 5020
+      "order": 5021
     },
     {
       "id": "auto-yu-news-233184131",
@@ -310,11 +326,11 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=233184131",
       "source": "영남대학교",
       "publishedAt": "2026-12-31",
-      "hits": 2011,
+      "hits": 2181,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-news",
-      "order": 5021
+      "order": 5022
     },
     {
       "id": "auto-yu-news-233184115",
@@ -326,23 +342,7 @@
       "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=233184115",
       "source": "영남대학교",
       "publishedAt": "2026-12-31",
-      "hits": 1862,
-      "enabled": true,
-      "auto": true,
-      "sourceId": "yu-news",
-      "order": 5022
-    },
-    {
-      "id": "auto-yu-news-233184103",
-      "type": "news",
-      "badge": "영대소식",
-      "icon": "📢",
-      "title": "[앵커-초광역] 창업 아이디어에서 특허까지, AI 특허 실무 특강 수강생 모집",
-      "summary": "",
-      "url": "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=233184103",
-      "source": "영남대학교",
-      "publishedAt": "2026-12-31",
-      "hits": 2165,
+      "hits": 2021,
       "enabled": true,
       "auto": true,
       "sourceId": "yu-news",
